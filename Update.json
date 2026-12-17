@@ -1,0 +1,11 @@
+{
+  "Version": "1.0",
+  "Notification": "Thêm map Sự kiện",
+  "Update": [
+    {
+      "Name": "TOOLPVT.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroinazuma/main/TOOLPVT.exe",
+      "Path": "\\"
+    }
+  ]
+}
