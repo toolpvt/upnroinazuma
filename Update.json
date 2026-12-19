@@ -1,10 +1,25 @@
 {
   "Version": "1.0",
-  "Notification": "Thêm map Sự kiện",
+  "Notification": "Thêm map",
   "Update": [
     {
       "Name": "TOOLPVT.exe",
       "Link": "https://raw.githubusercontent.com/toolpvt/upnroinazuma/main/TOOLPVT.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "TOOL_UPSM.exe",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroinazuma/main/TOOL_UPSM.exe",
+      "Path": "\\"
+    },
+    {
+      "Name": "iditem.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroinazuma/main/iditem.txt",
+      "Path": "\\"
+    },
+    {
+      "Name": "mapid.txt",
+      "Link": "https://raw.githubusercontent.com/toolpvt/upnroinazuma/main/mapid.txt",
       "Path": "\\"
     }
   ]
