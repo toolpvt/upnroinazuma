@@ -1,0 +1,2298 @@
+0: Áo vải 3 lỗ -- icon: 390
+1: Áo sợi len -- icon: 393
+2: Áo vải thô -- icon: 392
+3: Áo vải dày -- icon: 389
+4: Áo len Pico -- icon: 394
+5: Áo giáp sắt -- icon: 391
+6: Quần vải đen -- icon: 396
+7: Quần sợi len -- icon: 398
+8: Quần vải thô -- icon: 400
+9: Quần vải dày -- icon: 395
+10: Quần vải thô Pico -- icon: 397
+11: Quần giáp sắt -- icon: 399
+12: Rada cấp 1 -- icon: 1089
+13: Đậu thần cấp 1 -- icon: 241
+14: Ngọc Rồng 1 sao -- icon: 419
+15: Ngọc Rồng 2 sao -- icon: 420
+16: Ngọc Rồng 3 sao -- icon: 421
+17: Ngọc Rồng 4 sao -- icon: 422
+18: Ngọc Rồng 5 sao -- icon: 423
+19: Ngọc Rồng 6 sao -- icon: 424
+20: Ngọc Rồng 7 sao -- icon: 425
+21: Găng vải đen -- icon: 408
+22: Găng sợi len -- icon: 411
+23: Găng vải thô -- icon: 409
+24: Găng thun đen -- icon: 408
+25: Găng len Pico -- icon: 412
+26: Găng sắt -- icon: 410
+27: Giầy nhựa -- icon: 401
+28: Giầy sợi len -- icon: 405
+29: Giầy vải thô -- icon: 403
+30: Giầy cao su -- icon: 401
+31: Giầy nhựa Pico -- icon: 406
+32: Giầy sắt -- icon: 404
+33: Áo thun 3 lỗ -- icon: 390
+34: Áo thun dày -- icon: 389
+35: Quần thun đen -- icon: 396
+36: Quần thun dày -- icon: 395
+37: Găng vải dày -- icon: 407
+38: Găng thun dày -- icon: 407
+39: Giày nhựa đế dày -- icon: 402
+40: Giày cao su đế dày -- icon: 402
+41: Áo sợi gai -- icon: 393
+42: Áo thun Pico -- icon: 394
+43: Quần sợi gai -- icon: 398
+44: Quần thun Pico -- icon: 397
+45: Găng thun Pico -- icon: 412
+46: Găng sợi gai -- icon: 411
+47: Giầy sợi gai -- icon: 405
+48: Giầy cao su Pico -- icon: 406
+49: Áo thun thô -- icon: 392
+50: Áo giáp đồng -- icon: 391
+51: Quần thun thô -- icon: 400
+52: Quần giáp đồng -- icon: 399
+53: Găng thun thô -- icon: 409
+54: Găng đồng -- icon: 410
+55: Giầy cao su thô -- icon: 403
+56: Giầy đồng -- icon: 404
+57: Rada cấp 2 -- icon: 433
+58: Rada cấp 3 -- icon: 1022
+59: Rada cấp 4 -- icon: 1023
+60: Đậu thần cấp 2 -- icon: 241
+61: Đậu thần cấp 3 -- icon: 241
+62: Đậu thần cấp 4 -- icon: 241
+63: Đậu thần cấp 5 -- icon: 241
+64: Đậu thần cấp 6 -- icon: 241
+65: Đậu thần cấp 7 -- icon: 241
+66: Sách đấm Dragon lv1 -- icon: 644
+67: Sách đấm Dragon lv2 -- icon: 645
+68: Sách đấm Dragon lv3 -- icon: 646
+69: Sách đấm Dragon lv4 -- icon: 647
+70: Sách đấm Dragon lv5 -- icon: 648
+71: Sách đấm Dragon lv6 -- icon: 649
+72: Sách đấm Dragon lv7 -- icon: 650
+73: Đùi gà -- icon: 643
+74: Đùi gà nướng -- icon: 643
+75: Đùi heo Xayda -- icon: 241
+76: Vàng -- icon: 927
+77: Ngọc -- icon: 932
+78: Đứa bé -- icon: 737
+79: Sách đấm Demon lv1 -- icon: 665
+80: Sách đấm Demon lv2 -- icon: 666
+81: Sách đấm Demon lv3 -- icon: 667
+82: Sách đấm Demon lv4 -- icon: 668
+83: Sách đấm Demon lv5 -- icon: 669
+84: Sách đấm Demon lv6 -- icon: 670
+85: Truyện tranh -- icon: 1041
+86: Sách đấm Demon lv7 -- icon: 671
+87: Sách đấm Galick lv1 -- icon: 679
+88: Sách đấm Galick lv2 -- icon: 680
+89: Sách đấm Galick lv3 -- icon: 681
+90: Sách đấm Galick lv4 -- icon: 682
+91: Sách đấm Galick lv5 -- icon: 683
+92: Sách đấm Galick lv6 -- icon: 684
+93: Sách đấm Galick lv7 -- icon: 685
+94: Sách Kamejoko lv1 -- icon: 651
+95: Sách Kamejoko lv2 -- icon: 652
+96: Sách Kamejoko lv3 -- icon: 653
+97: Sách Kamejoko lv4 -- icon: 654
+98: Sách Kamejoko lv5 -- icon: 655
+99: Sách Kamejoko lv6 -- icon: 656
+100: Sách Kamejoko lv7 -- icon: 657
+101: Sách Masenko lv1 -- icon: 672
+102: Sách Masenko lv2 -- icon: 673
+103: Sách Masenko lv3 -- icon: 674
+104: Sách Masenko lv4 -- icon: 675
+105: Sách Masenko lv5 -- icon: 676
+106: Sách Masenko lv6 -- icon: 677
+107: Sách Masenko lv7 -- icon: 678
+108: Sách Antomic lv1 -- icon: 686
+109: Sách Antomic lv2 -- icon: 687
+110: Sách Antomic lv3 -- icon: 688
+111: Sách Antomic lv4 -- icon: 689
+112: Sách Antomic lv5 -- icon: 690
+113: Sách Antomic lv6 -- icon: 691
+114: Sách Antomic lv7 -- icon: 692
+115: Thái Dương Hạ San lv1 -- icon: 658
+116: Thái Dương Hạ San lv2 -- icon: 659
+117: Thái Dương Hạ San lv3 -- icon: 660
+118: Thái Dương Hạ San lv4 -- icon: 661
+119: Thái Dương Hạ San lv5 -- icon: 662
+120: Thái Dương Hạ San lv6 -- icon: 663
+121: Thái Dương Hạ San lv7 -- icon: 664
+122: Sách học Trị thương lv1 -- icon: 1090
+123: Sách học Trị thương lv2 -- icon: 1091
+124: Sách học Trị thương lv3 -- icon: 1092
+125: Sách học Trị thương lv4 -- icon: 1093
+126: Sách học Trị thương lv5 -- icon: 1094
+127: Sách học Trị thương lv6 -- icon: 1095
+128: Sách học Trị thương lv7 -- icon: 1096
+129: Tái tạo năng lượng lv1 -- icon: 1097
+130: Tái tạo năng lượng lv2 -- icon: 1098
+131: Tái tạo năng lượng lv3 -- icon: 1099
+132: Tái tạo năng lượng lv4 -- icon: 1100
+133: Tái tạo năng lượng lv5 -- icon: 1101
+134: Tái tạo năng lượng lv6 -- icon: 1102
+135: Tái tạo năng lượng lv7 -- icon: 1103
+136: Áo vải Kame -- icon: 938
+137: Áo thun Kame -- icon: 938
+138: Áo võ Kame -- icon: 949
+139: Áo võ Goku -- icon: 949
+140: Quần vải Kame -- icon: 939
+141: Quần thun Kame -- icon: 939
+142: Quần võ Kame -- icon: 950
+143: Quần võ goku -- icon: 950
+144: Găng vải Kame -- icon: 947
+145: Găng thun Kame -- icon: 947
+146: Găng võ Kame -- icon: 953
+147: Găng võ goku -- icon: 953
+148: Giày nhựa Kame -- icon: 940
+149: Giày cao su Kame -- icon: 940
+150: Giày võ kame -- icon: 952
+151: Giày võ goku -- icon: 952
+152: Áo choàng len -- icon: 942
+153: Áo choàng thun -- icon: 942
+154: Áo vải Pico -- icon: 959
+155: Áo da Pico -- icon: 959
+156: Quần len cứng -- icon: 943
+157: Quần thun cứng -- icon: 943
+158: Quần vải cứng Pico -- icon: 960
+159: Quần vải mềm Pico -- icon: 960
+160: Găng len cứng -- icon: 948
+161: Găng thun cứng -- icon: 948
+162: Găng vải Pico -- icon: 961
+163: Găng da Pico -- icon: 961
+164: Giày nhựa cứng -- icon: 945
+165: Giày cao su cứng -- icon: 945
+166: Giày da Pico -- icon: 963
+167: Giày sắt Pico -- icon: 963
+168: Áo giáp bạc -- icon: 934
+169: Áo giáp vàng -- icon: 934
+170: Áo lông Xayda -- icon: 954
+171: Áo khoác Xayda -- icon: 954
+172: Quần giáp bạc -- icon: 935
+173: Quần giáp vàng -- icon: 935
+174: Quần lông Xayda -- icon: 955
+175: Quần da Xayda -- icon: 955
+176: Găng bạc -- icon: 946
+177: Găng vàng -- icon: 946
+178: Găng lông Xayda -- icon: 956
+179: Găng da Xayda -- icon: 956
+180: Giày bạc -- icon: 936
+181: Giày vàng -- icon: 936
+182: Giày lông Xayda -- icon: 957
+183: Giày da Xayda -- icon: 957
+184: Rada cấp 5 -- icon: 1019
+185: Rada cấp 6 -- icon: 1020
+186: Rada cấp 7 -- icon: 1021
+187: Rada cấp 8 -- icon: 434
+188: Vàng -- icon: 928
+189: Vàng -- icon: 929
+190: Vàng -- icon: 930
+191: Cà chua -- icon: 931
+192: Cà rốt -- icon: 933
+193: Gói 10 viên Capsule -- icon: 1087
+194: Viên Capsule đặc biệt -- icon: 1088
+195: Siêu thánh thủy -- icon: 1088
+196: Avatar -- icon: 1383
+197: Avatar -- icon: 1380
+198: Avatar -- icon: 1379
+199: Avatar -- icon: 1378
+200: Avatar -- icon: 1381
+201: Avatar -- icon: 1382
+202: Avatar -- icon: 1377
+203: Avatar -- icon: 1387
+204: Avatar -- icon: 1385
+205: Avatar -- icon: 1389
+206: Avatar -- icon: 1384
+207: Avatar -- icon: 1386
+208: Avatar -- icon: 1388
+209: Avatar -- icon: 17
+210: Avatar -- icon: 17
+211: Nho tím -- icon: 1394
+212: Nho xanh -- icon: 1395
+213: Bùa Trí Tuệ -- icon: 1403
+214: Bùa Mạnh Mẽ -- icon: 1404
+215: Bùa Da Trâu -- icon: 1405
+216: Bùa Oai Hùng -- icon: 1406
+217: Bùa Bất Tử -- icon: 1407
+218: Bùa Dẻo Dai -- icon: 1408
+219: Bùa Thu Hút -- icon: 1409
+220: Đá lục bảo -- icon: 1420
+221: Đá Saphia -- icon: 1419
+222: Đá Ruby -- icon: 1416
+223: Đá Titan -- icon: 1417
+224: Đá thạch anh tím -- icon: 1418
+225: Mảnh đá vụn -- icon: 1421
+226: Bình nước phép -- icon: 1422
+227: Avatar VIP -- icon: 1477
+228: Avatar VIP -- icon: 1454
+229: Avatar VIP -- icon: 1478
+230: Áo bạc Goku -- icon: 1689
+231: Áo vàng Goku -- icon: 1689
+232: Áo da Calic -- icon: 1688
+233: Áo jean Calic -- icon: 1688
+234: Áo sắt Tron -- icon: 1692
+235: Áo đồng Tron -- icon: 1692
+236: Áo bạc Zealot -- icon: 1693
+237: Áo vàng Zealot -- icon: 1693
+238: Áo lông đỏ -- icon: 1690
+239: Áo siêu xayda -- icon: 1690
+240: Áo Kaio -- icon: 1691
+241: Áo lưỡng long -- icon: 1691
+242: Quần bạc Goku -- icon: 1695
+243: Quần vàng Goku -- icon: 1695
+244: Quần da Calic -- icon: 1694
+245: Quần jean Calic -- icon: 1694
+246: Quần sắt Tron -- icon: 1698
+247: Quần đồng Tron -- icon: 1698
+248: Quần bạc Zealot -- icon: 1699
+249: Quần vàng Zealot -- icon: 1699
+250: Quần lông đỏ -- icon: 1696
+251: Quần siêu Xayda -- icon: 1696
+252: Quần Kaio -- icon: 1697
+253: Quần lưỡng long -- icon: 1697
+254: Găng bạc Goku -- icon: 1707
+255: Găng vàng Goku -- icon: 1707
+256: Găng da Calic -- icon: 1706
+257: Găng jean Calic -- icon: 1706
+258: Găng sắt Tron -- icon: 1711
+259: Găng đồng Tron -- icon: 1711
+260: Găng bạc Zealot -- icon: 1710
+261: Găng vàng Zealot -- icon: 1710
+262: Găng lông đỏ -- icon: 1708
+263: Găng siêu Xayda -- icon: 1708
+264: Găng Kaio -- icon: 1709
+265: Găng lưỡng long -- icon: 1709
+266: Giày bạc Goku -- icon: 1701
+267: Giày vàng Goku -- icon: 1701
+268: Giày da Calic -- icon: 1700
+269: Giày jean Calic -- icon: 1700
+270: Giày sắt Tron -- icon: 1704
+271: Giày đồng Tron -- icon: 1704
+272: Giày bạc Zealot -- icon: 1705
+273: Giày vàng Zealot -- icon: 1705
+274: Giày lông đỏ -- icon: 1702
+275: Giày siêu Xayda -- icon: 1702
+276: Giày Kaio -- icon: 1703
+277: Giày lưỡng long -- icon: 1703
+278: Rada cấp 9 -- icon: 1712
+279: Rada cấp 10 -- icon: 1712
+280: Rada cấp 11 -- icon: 1713
+281: Rada cấp 12 -- icon: 1713
+282: Cải trang -- icon: 2127
+283: Cải trang -- icon: 2128
+284: Cải trang -- icon: 1210
+285: Cải trang -- icon: 2126
+286: Cải trang -- icon: 2129
+287: Cải trang -- icon: 2133
+288: Cải trang -- icon: 2137
+289: Cải trang -- icon: 2125
+290: Cải trang -- icon: 2124
+291: Cải trang -- icon: 2131
+292: Cải trang -- icon: 2123
+293: Gói 30 đậu thần cấp 1 -- icon: 241
+294: Gói 30 đậu thần cấp 2 -- icon: 241
+295: Gói 30 đậu thần cấp 3 -- icon: 241
+296: Gói 30 đậu thần cấp 4 -- icon: 241
+297: Gói 30 đậu thần cấp 5 -- icon: 241
+298: Gói 30 đậu thần cấp 6 -- icon: 241
+299: Gói 30 đậu thần cấp 7 -- icon: 241
+300: Kaioken lv1 -- icon: 716
+301: Kaioken lv2 -- icon: 716
+302: Kaioken lv3 -- icon: 716
+303: Kaioken lv4 -- icon: 716
+304: Kaioken lv5 -- icon: 716
+305: Kaioken lv6 -- icon: 716
+306: Kaioken lv7 -- icon: 716
+307: Quả cầu Kênh Khi lv1 -- icon: 717
+308: Quả cầu Kênh Khi lv2 -- icon: 717
+309: Quả cầu Kênh Khi lv3 -- icon: 717
+310: Quả cầu Kênh Khi lv4 -- icon: 717
+311: Quả cầu Kênh Khi lv5 -- icon: 717
+312: Quả cầu Kênh Khi lv6 -- icon: 717
+313: Quả cầu Kênh Khi lv7 -- icon: 717
+314: Hóa khỉ khổng lồ lv1 -- icon: 718
+315: Hóa khỉ khổng lồ lv2 -- icon: 718
+316: Hóa khỉ khổng lồ lv3 -- icon: 718
+317: Hóa khỉ khổng lồ lv4 -- icon: 718
+318: Hóa khỉ khổng lồ lv5 -- icon: 718
+319: Hóa khỉ khổng lồ lv6 -- icon: 718
+320: Hóa khỉ khổng lồ lv7 -- icon: 718
+321: Bom hi sinh lv1 -- icon: 2248
+322: Bom hi sinh lv2 -- icon: 2248
+323: Bom hi sinh lv3 -- icon: 2248
+324: Bom hi sinh lv4 -- icon: 2248
+325: Bom hi sinh lv5 -- icon: 2248
+326: Bom hi sinh lv6 -- icon: 2248
+327: Bom hi sinh lv7 -- icon: 2248
+328: Makankosappo lv1 -- icon: 723
+329: Makankosappo lv2 -- icon: 723
+330: Makankosappo lv3 -- icon: 723
+331: Makankosappo lv4 -- icon: 723
+332: Makankosappo lv5 -- icon: 723
+333: Makankosappo lv6 -- icon: 723
+334: Makankosappo lv7 -- icon: 723
+335: Đẻ trứng lv1 -- icon: 722
+336: Đẻ trứng lv2 -- icon: 722
+337: Đẻ trứng lv3 -- icon: 722
+338: Đẻ trứng lv4 -- icon: 722
+339: Đẻ trứng lv5 -- icon: 722
+340: Đẻ trứng lv6 -- icon: 722
+341: Đẻ trứng lv7 -- icon: 722
+342: Vệ tinh trí lực -- icon: 2265
+343: Vệ tinh trí tuệ -- icon: 2266
+344: Vệ tinh phòng thủ -- icon: 2267
+345: Vệ tinh sinh lực -- icon: 2264
+346: Cân đẩu vân -- icon: 2273
+347: Phi Long -- icon: 2277
+348: Ván bay -- icon: 2275
+349: Cân đẩu vân VIP -- icon: 2274
+350: Phi Long VIP -- icon: 2278
+351: Ván bay VIP -- icon: 2276
+352: Đậu thần cấp 8 -- icon: 241
+353: Ngọc Rồng Namek 1 Sao -- icon: 2280
+354: Ngọc Rồng Namek 2 Sao -- icon: 2281
+355: Ngọc Rồng Namek 3 Sao -- icon: 2282
+356: Ngọc Rồng Namek 4 Sao -- icon: 2283
+357: Ngọc Rồng Namek 5 Sao -- icon: 2284
+358: Ngọc Rồng Namek 6 Sao -- icon: 2285
+359: Ngọc Rồng Namek 7 Sao -- icon: 2286
+360: Ngọc Rồng Namek -- icon: 2287
+361: Gói 10 Rađa dò ngọc -- icon: 2295
+362: Hóa thạch Ngọc Rồng -- icon: 2288
+363: Tháo cờ -- icon: 2761
+364: Cờ xanh -- icon: 2330
+365: Cờ đỏ -- icon: 2323
+366: Cờ tím -- icon: 2327
+367: Cờ vàng -- icon: 2326
+368: Cờ lục -- icon: 2324
+369: Cờ hồng -- icon: 2329
+370: Cờ cam -- icon: 2328
+371: Cờ xám -- icon: 2331
+372: Ngọc rồng 1 sao đen -- icon: 2315
+373: Ngọc rồng 2 sao đen -- icon: 2316
+374: Ngọc rồng 3 sao đen -- icon: 2317
+375: Ngọc rồng 4 sao đen -- icon: 2318
+376: Ngọc rồng 5 sao đen -- icon: 2319
+377: Ngọc rồng 6 sao đen -- icon: 2320
+378: Ngọc rồng 7 sao đen -- icon: 2321
+379: Máy dò Capsule kì bí -- icon: 2758
+380: Viên Capsule kì bí -- icon: 2759
+381: Cuồng nộ -- icon: 2754
+382: Bổ huyết -- icon: 2755
+383: Bổ khí -- icon: 2756
+384: Giáp Xên bọ hung -- icon: 2757
+385: Ẩn danh -- icon: 2760
+386: Nón Noel Xám -- icon: 2782
+387: Nón Noel Đỏ -- icon: 2783
+388: Nón Noel Xanh -- icon: 2781
+389: Nón Noel Xám -- icon: 2785
+390: Nón Noel Đỏ -- icon: 2786
+391: Nón Noel Xanh -- icon: 2766
+392: Nón Noel Xám -- icon: 2788
+393: Nón Noel Đỏ -- icon: 2780
+394: Nón Noel Xanh -- icon: 2787
+395: Nhân vật bí ẩn -- icon: 2760
+396: Thú cưỡi cực VIP -- icon: 10665
+397: Hộp quà tết -- icon: 2987
+398: Hộp quà tết -- icon: 2987
+399: Thiệp chúc tết -- icon: 2988
+400: Đặt tên đệ tử -- icon: 2989
+401: Đổi đệ tử -- icon: 737
+402: Nâng kỹ năng 1 đệ tử -- icon: 7098
+403: Nâng kỹ năng 2 đệ tử -- icon: 7099
+404: Nâng kỹ năng 3 đệ tử -- icon: 7100
+405: Cải trang -- icon: 2026
+406: Cải trang -- icon: 2057
+407: Cải trang -- icon: 2088
+408: Cải trang -- icon: 3047
+409: Cải trang -- icon: 3045
+410: Cải trang -- icon: 3014
+411: Cải trang -- icon: 2467
+412: Avatar -- icon: 19
+413: Avatar -- icon: 266
+414: Avatar -- icon: 268
+415: Avatar -- icon: 121
+416: Avatar -- icon: 263
+417: Avatar -- icon: 271
+418: Avatar -- icon: 91
+419: Avatar -- icon: 259
+420: Avatar -- icon: 261
+421: Cải trang -- icon: 3099
+422: Cải trang -- icon: 3069
+423: Cải trang -- icon: 3390
+424: Cải trang -- icon: 3245
+425: Cải trang -- icon: 9837
+426: Cải trang -- icon: 3310
+427: Cải trang -- icon: 3183
+428: Cải trang -- icon: 3215
+429: Cải trang -- icon: 1871
+430: Cải trang -- icon: 2123
+431: Cải trang -- icon: 2124
+432: Cải trang -- icon: 1964
+433: Cải trang -- icon: 1995
+434: Khiên năng lượng lv1 -- icon: 3784
+435: Khiên năng lượng lv2 -- icon: 3784
+436: Khiên năng lượng lv3 -- icon: 3784
+437: Khiên năng lượng lv4 -- icon: 3784
+438: Khiên năng lượng lv5 -- icon: 3784
+439: Khiên năng lượng lv6 -- icon: 3784
+440: Khiên năng lượng lv7 -- icon: 3784
+441: Sao pha lê đỏ -- icon: 3887
+442: Sao pha lê lam -- icon: 3888
+443: Sao pha lê hồng -- icon: 3889
+444: Sao pha lê tím -- icon: 3890
+445: Sao pha lê cam -- icon: 3891
+446: Sao pha lê vàng -- icon: 3892
+447: Sao pha lê lục -- icon: 3893
+448: Cải trang -- icon: 3496
+449: Cải trang -- icon: 3745
+450: Cải trang -- icon: 3469
+451: Cải trang -- icon: 3407
+452: Cải trang -- icon: 3438
+453: Chiến thuyền Tennis -- icon: 3894
+454: Bông tai Porata -- icon: 3896
+455: Cải trang -- icon: 3995
+456: Bình nước -- icon: 4029
+457: Thỏi vàng -- icon: 4028
+458: Cải trang -- icon: 3558
+459: Phiếu giảm giá -- icon: 4030
+460: Cục xương -- icon: 4032
+461: Cải trang -- icon: 3933
+462: Củ cà rốt -- icon: 4083
+463: Cải trang -- icon: 4044
+464: Cải trang -- icon: 4116
+465: Bánh Trung Thu 1 trứng -- icon: 4042
+466: Bánh Trung Thu 2 trứng -- icon: 4043
+467: Lồng đèn Ông Sao -- icon: 4124
+468: Lồng đèn Cá chép -- icon: 4122
+469: Lồng đèn Kéo Quân -- icon: 4121
+470: Lồng đèn Ông trăng -- icon: 4123
+471: Lồng đèn Hội An -- icon: 4120
+472: Bánh Trung Thu Đặc Biệt -- icon: 4125
+473: Hộp bánh Trung Thu -- icon: 4126
+474: Sách Biến Sôcôla lv1 -- icon: 3780
+475: Sách Biến Sôcôla lv2 -- icon: 3780
+476: Sách Biến Sôcôla lv3 -- icon: 3780
+477: Sách Biến Sôcôla lv4 -- icon: 3780
+478: Sách Biến Sôcôla lv5 -- icon: 3780
+479: Sách Biến Sôcôla lv6 -- icon: 3780
+480: Sách Biến Sôcôla lv7 -- icon: 3780
+481: Sách Liên hoàn lv1 -- icon: 3778
+482: Sách Liên hoàn lv2 -- icon: 3778
+483: Sách Liên hoàn lv3 -- icon: 3778
+484: Sách Liên hoàn lv4 -- icon: 3778
+485: Sách Liên hoàn lv5 -- icon: 3778
+486: Sách Liên hoàn lv6 -- icon: 3778
+487: Sách Liên hoàn lv7 -- icon: 3778
+488: Sách Dịch Chuyển lv1 -- icon: 3783
+489: Sách Dịch Chuyển lv2 -- icon: 3783
+490: Sách Dịch Chuyển lv3 -- icon: 3783
+491: Sách Dịch Chuyển lv4 -- icon: 3783
+492: Sách Dịch Chuyển lv5 -- icon: 3783
+493: Sách Dịch Chuyển lv6 -- icon: 3783
+494: Sách Dịch Chuyển lv7 -- icon: 3783
+495: Sách Thôi Miên lv1 -- icon: 3782
+496: Sách Thôi Miên lv2 -- icon: 3782
+497: Sách Thôi Miên lv3 -- icon: 3782
+498: Sách Thôi Miên lv4 -- icon: 3782
+499: Sách Thôi Miên lv5 -- icon: 3782
+500: Sách Thôi Miên lv6 -- icon: 3782
+501: Sách Thôi Miên lv7 -- icon: 3782
+502: Sách Trói lv1 -- icon: 3779
+503: Sách Trói lv2 -- icon: 3779
+504: Sách Trói lv3 -- icon: 3779
+505: Sách Trói lv4 -- icon: 3779
+506: Sách Trói lv5 -- icon: 3779
+507: Sách Trói lv6 -- icon: 3779
+508: Sách Trói lv7 -- icon: 3779
+509: Sách Huýt Sáo lv1 -- icon: 3781
+510: Sách Huýt Sáo lv2 -- icon: 3781
+511: Sách Huýt Sáo lv3 -- icon: 3781
+512: Sách Huýt Sáo lv4 -- icon: 3781
+513: Sách Huýt Sáo lv5 -- icon: 3781
+514: Sách Huýt Sáo lv6 -- icon: 3781
+515: Sách Huýt Sáo lv7 -- icon: 3781
+516: Sôcôla -- icon: 4133
+517: Mở rộng hành trang -- icon: 4340
+518: Mở rộng rương đồ -- icon: 265
+519: Cờ Kaiô -- icon: 4386
+520: Cờ Mabư -- icon: 4385
+521: Tự động luyện tập -- icon: 4387
+522: Bùa Đệ Tử -- icon: 1403
+523: Đậu thần cấp 9 -- icon: 241
+524: Cải trang -- icon: 2560
+525: Cải trang -- icon: 9836
+526: Cải trang -- icon: 2345
+527: Cải trang -- icon: 2376
+528: Cải trang -- icon: 2407
+529: Giáp tập luyện cấp 1 -- icon: 4429
+530: Giáp tập luyện cấp 2 -- icon: 4430
+531: Giáp tập luyện cấp 3 -- icon: 4431
+532: Quỷ Chim -- icon: 4433
+533: Kẹo giáng sinh -- icon: 4432
+534: Giáp tập luyện cấp 1 -- icon: 4429
+535: Giáp tập luyện cấp 2 -- icon: 4430
+536: Giáp tập luyện cấp 3 -- icon: 4431
+537: Chữ giải -- icon: 1403
+538: Chữ khai -- icon: 1404
+539: Chữ phong -- icon: 1407
+540: Chữ ấn -- icon: 1406
+541: Quả Hồng Đào -- icon: 4547
+542: Quả Hồng Hắc Hóa -- icon: 20622
+543: Vòng  Kim Cô -- icon: 4546
+544: Cải trang -- icon: 4543
+545: Cải trang -- icon: 4464
+546: Cải trang -- icon: 4466
+547: Ngộ Không Nhí -- icon: 4468
+548: Cải trang -- icon: 4498
+549: Cải trang -- icon: 2715
+550: Cải trang -- icon: 2592
+551: Cải trang -- icon: 2529
+552: Cải trang -- icon: 2684
+553: Pháo bông -- icon: 4548
+554: Siêu Pháo bông x100 -- icon: 4548
+555: Áo Thần Linh -- icon: 4647
+556: Quần Thần Linh -- icon: 4648
+557: Áo Thần Namếc -- icon: 4657
+558: Quần Thần namếc -- icon: 4658
+559: Áo Thần Xayda -- icon: 4652
+560: Quần Thần Xayda -- icon: 4654
+561: Nhẫn Thần Linh -- icon: 6314
+562: Găng Thần Linh -- icon: 4650
+563: Giầy Thần Linh -- icon: 4649
+564: Găng Thần Namếc -- icon: 4659
+565: Giầy Thần Namếc -- icon: 4660
+566: Găng Thần Xayda -- icon: 4656
+567: Giầy Thần Xayda -- icon: 4655
+568: Quả Trứng -- icon: 2164
+569: Dưa Hấu -- icon: 4671
+570: Rương Gỗ -- icon: 265
+571: Rương Bạc -- icon: 5006
+572: Rương Vàng -- icon: 5007
+573: Capsule Bạc -- icon: 5005
+574: Capsule Vàng -- icon: 5004
+575: Cải trang -- icon: 4354
+576: Cải trang -- icon: 4135
+577: Cải trang -- icon: 4165
+578: Cải trang -- icon: 2957
+579: Đuôi khỉ -- icon: 5072
+580: Cải trang -- icon: 3047
+581: Cải trang -- icon: 3045
+582: Cải trang -- icon: 3014
+583: Cải trang Póc -- icon: 2467
+584: Cải trang -- icon: 4116
+585: Bí ngô -- icon: 5138
+586: Cải trang -- icon: 3469
+587: Cải trang -- icon: 3407
+588: Cải trang -- icon: 3496
+589: Bông hoa -- icon: 5206
+590: Bí kiếp -- icon: 5207
+591: Cải trang Siêu Thần -- icon: 5087
+592: Cải trang Yardrat -- icon: 5211
+593: Cải trang Yardrat -- icon: 5211
+594: Cải trang Yardrat -- icon: 5211
+595: Đậu thần cấp 10 -- icon: 241
+596: Gói 30 đậu thần cấp 8 -- icon: 241
+597: Gói 30 đậu thần cấp 9 -- icon: 241
+598: Avatar -- icon: 5235
+599: Avatar -- icon: 5233
+600: Avatar -- icon: 5237
+601: Cải trang Hợp Thể -- icon: 5273
+602: Cải trang Hợp Thể -- icon: 5306
+603: Cải trang Hợp Thể -- icon: 5242
+604: Cải trang VIP -- icon: 5304
+605: Cải trang VIP -- icon: 5075
+606: Cải trang VIP -- icon: 5079
+607: Cải trang Chan Xư -- icon: 3682
+608: Cải trang Lão Cận -- icon: 3964
+609: Cải trang Xayda -- icon: 4938
+610: Bông hoa -- icon: 5206
+611: Bản đồ kho báu -- icon: 5428
+612: Cải trang Arale -- icon: 5344
+613: Cải trang Gatchan -- icon: 5403
+614: Cải trang Obotchaman -- icon: 5372
+615: Cải trang -- icon: 1964
+616: Cải trang -- icon: 1871
+617: Cải trang -- icon: 1995
+618: Cải trang Luffy -- icon: 5432
+619: Cải trang Zoro -- icon: 5465
+620: Cải trang Sanji -- icon: 5495
+621: Cải trang Brook -- icon: 5526
+622: Cải trang Chopper -- icon: 5680
+623: Cải trang Nami -- icon: 5617
+624: Cải trang Franky -- icon: 5556
+625: Cải trang Usopp -- icon: 5587
+626: Cải trang Robin -- icon: 5649
+627: Capsule quà tặng -- icon: 2759
+628: Cải trang Hải Tặc -- icon: 5721
+629: Cải trang Fide vàng -- icon: 4812
+630: Cải trang Frost 1 -- icon: 4719
+631: Cải trang Frost 2 -- icon: 4750
+632: Cải trang Frost 3 -- icon: 4781
+633: Cải trang Píc -- icon: 1348
+634: Cải trang King kong -- icon: 2498
+635: Cải trang Pi láp -- icon: 5827
+636: Cải trang Mai -- icon: 5758
+637: Cải trang Su -- icon: 5789
+638: Bình chứa Commeson -- icon: 5829
+639: Cải trang Hợp Thể -- icon: 5834
+640: Cải trang Hợp Thể -- icon: 5865
+641: Cải trang Hợp Thể -- icon: 5898
+642: Cải trang ma trơi -- icon: 6091
+643: Cải trang dơi nhí -- icon: 6094
+644: Cải trang bộ xương -- icon: 11750
+645: Cải trang bộ xương -- icon: 11754
+646: Cải trang bộ xương -- icon: 11752
+647: Cải trang Saibamen -- icon: 5995
+648: Hộp quà giáng sinh -- icon: 6123
+649: Tất,vớ giáng sinh -- icon: 6122
+650: Áo Hủy Diệt -- icon: 6315
+651: Quần Hủy Diệt -- icon: 6316
+652: Áo Hủy Diệt -- icon: 6320
+653: Quần Hủy Diệt -- icon: 6321
+654: Áo Hủy Diệt -- icon: 6310
+655: Quần Hủy Diệt -- icon: 6311
+656: Nhẫn Hủy Diệt -- icon: 6323
+657: Găng Hủy Diệt -- icon: 6318
+658: Giầy Hủy Diệt -- icon: 6317
+659: Găng Hủy Diệt -- icon: 6318
+660: Giầy Hủy Diệt -- icon: 6322
+661: Găng Hủy Diệt -- icon: 6318
+662: Giầy Hủy Diệt -- icon: 6312
+663: Bánh Pudding -- icon: 6324
+664: Xúc xích -- icon: 6325
+665: Kem dâu -- icon: 6326
+666: Mì ly -- icon: 6327
+667: Sushi -- icon: 6328
+668: Hộp quà Tết 2019 -- icon: 2987
+669: Dưa Hấu -- icon: 1040
+670: Cà rốt -- icon: 4083
+671: Bùa Trí Tuệ x3 -- icon: 1406
+672: Bùa Trí Tuệ x4 -- icon: 1407
+673: abcd -- icon: 5820
+674: Đá ngũ sắc -- icon: 6467
+675: Cải trang -- icon: 6473
+676: Cải trang -- icon: 6369
+677: Cải trang -- icon: 6470
+678: Cải trang -- icon: 6400
+679: Cải trang -- icon: 6338
+680: Cải trang -- icon: 6431
+681: Cải trang -- icon: 6329
+682: Avatar -- icon: 1350
+683: Avatar -- icon: 1352
+684: Avatar -- icon: 1354
+685: Avatar -- icon: 1330
+686: Avatar -- icon: 1334
+687: Avatar -- icon: 1344
+688: Avatar -- icon: 1342
+689: Avatar -- icon: 1346
+690: Avatar -- icon: 1348
+691: Quần đi biển -- icon: 6569
+692: Quần đi biển -- icon: 6569
+693: Quần đi biển -- icon: 6569
+694: Trái dừa -- icon: 6574
+695: Vỏ ốc -- icon: 6570
+696: Vỏ sò -- icon: 6573
+697: Con cua -- icon: 6571
+698: Sao biển -- icon: 6572
+699: Rương Bạc -- icon: 5006
+700: Rương Vàng -- icon: 5007
+701: KI +400K -- icon: 2756
+702: Ngọc bí 1 sao -- icon: 6579
+703: Ngọc bí 2 sao -- icon: 6580
+704: Ngọc bí 3 sao -- icon: 6581
+705: Ngọc bí 4 sao -- icon: 6582
+706: Ngọc bí 5 sao -- icon: 6583
+707: Ngọc bí 6 sao -- icon: 6584
+708: Ngọc bí 7 sao -- icon: 6585
+709: Bông hoa -- icon: 5206
+710: Cải trang -- icon: 5175
+711: Cải trang -- icon: 3527
+712: Truy -- icon: 1409
+713: Bắt -- icon: 1407
+714: Đại -- icon: 1406
+715: Vương -- icon: 1405
+716: Urôn -- icon: 1404
+717: Bao Lì Xì -- icon: 6764
+718: Vé tặng ngọc -- icon: 6765
+719: Cải trang -- icon: 6734
+720: Mảnh cải trang -- icon: 6777
+721: Phiếu giảm giá VIP -- icon: 4030
+722: Capsule hồng -- icon: 6782
+723: Bông hồng -- icon: 5206
+724: Cải trang -- icon: 6783
+725: Siêu thần thủy -- icon: 6848
+726: Mảnh giấy có chữ MA -- icon: 6847
+727: Siêu thần thủy -- icon: 6849
+728: Siêu thần thủy -- icon: 6850
+729: Cải trang Hatchiyack -- icon: 5963
+730: Cải trang Sói Basil -- icon: 6914
+731: Cải trang Sói Lavender -- icon: 6917
+732: Cải trang Sói Bergamo -- icon: 6949
+733: Cân đẩu vân ngũ sắc -- icon: 6980
+734: Ngọc Thố -- icon: 6981
+735: Lồng đèn cá chép -- icon: 6982
+736: Hộp quà 5 sao -- icon: 6983
+737: Capsule Trung Thu -- icon: 6984
+738: Cải trang Dr Lychee -- icon: 6852
+739: Cải trang Bill Bí Ngô -- icon: 6985
+740: Lưỡi hái Thần Chết -- icon: 7019
+741: Cánh dơi Dracula -- icon: 7022
+742: Cải trang Caufila Dơi -- icon: 7023
+743: Chổi bay Phù Thủy -- icon: 17199
+744: Cột nhà -- icon: 7063
+745: Bông tuyết -- icon: 7066
+746: Xe tuần lộc -- icon: 7067
+747: Cờ xanh dương -- icon: 2325
+748: Thịt heo -- icon: 7068
+749: Thúng nếp -- icon: 7069
+750: Thúng đậu xanh -- icon: 7070
+751: Lá dong -- icon: 7071
+752: Bàn Tay Công Lý -- icon: 24741
+753: Học cách tung chiêu -- icon: 24734
+754: Nón Chuột may mắn -- icon: 7085
+755: Nón Chuột may mắn -- icon: 7091
+756: Nón Chuột may mắn -- icon: 7088
+757: Túi Canh Tý 2020 -- icon: 7097
+758: Lõi Siêu Cấp -- icon: 20620
+759: Nâng kỹ năng 4 đệ tử -- icon: 7101
+760: Cải trang VIP -- icon: 7102
+761: Avatar đeo khẩu trang -- icon: 7134
+762: Avatar đeo khẩu trang -- icon: 7140
+763: Avatar đeo khẩu trang -- icon: 7137
+764: Khẩu trang -- icon: 7149
+765: Cải trang Gohan Bư -- icon: 4261
+766: Cờ xám -- icon: 1027
+767: Cờ đen -- icon: 1026
+768: Cờ xanh lá -- icon: 1033
+769: Cờ xanh biển -- icon: 1032
+770: Cờ hồng -- icon: 1028
+771: Cờ cam -- icon: 1029
+772: Cờ vàng -- icon: 1031
+773: Cờ tím -- icon: 1030
+774: Cờ xanh dạ -- icon: 1025
+775: Cờ đỏ -- icon: 1034
+776: Khăn xanh lá -- icon: 1063
+777: Khăn xanh dương -- icon: 1064
+778: Khăn vàng -- icon: 1065
+779: Khăn tím -- icon: 1066
+780: Khăn nâu -- icon: 1067
+781: Khăn xám -- icon: 1070
+782: Khăn đỏ -- icon: 1072
+783: Khăn hồng -- icon: 1068
+784: Khăn xanh dạ -- icon: 1069
+785: Ba lô -- icon: 1038
+786: Đao -- icon: 1044
+787: Gậy -- icon: 1039
+788: Mai rùa -- icon: 1035
+789: Giỏ bơ -- icon: 1043
+790: Giỏ dưa hấu -- icon: 1040
+791: Giỏ củ cải trắng -- icon: 1036
+792: Giỏ cà rốt -- icon: 1037
+793: Giỏ chuối -- icon: 1042
+794: Gậy phép -- icon: 1084
+795: Ghế bay -- icon: 7221
+796: Hộp Capsule -- icon: 7222
+797: Bùa Trí Tuệ -- icon: 1403
+798: Bùa Mạnh Mẽ -- icon: 1404
+799: Bùa Da Trâu -- icon: 1405
+800: Lồng đèn Cô Vy -- icon: 7226
+801: Lồng đèn Con tàu -- icon: 7227
+802: Lồng đèn Con gà -- icon: 7230
+803: Lồng đèn Con bướm -- icon: 7233
+804: Lồng đèn Đôrêmon -- icon: 7236
+805: Vòng sáng thiên thần -- icon: 7334
+806: Cải trang Đôrêmon -- icon: 7189
+807: Ngọc đen 1 sao -- icon: 7337
+808: Ngọc đen 2 sao -- icon: 7338
+809: Ngọc đen 3 sao -- icon: 7339
+810: Ngọc đen 4 sao -- icon: 7340
+811: Ngọc đen 5 sao -- icon: 7341
+812: Ngọc đen 6 sao -- icon: 7342
+813: Ngọc đen 7 sao -- icon: 7343
+814: Ma trơi -- icon: 7352
+815: Hồn ma Goku -- icon: 7353
+816: Hồn ma Ca đíc -- icon: 7354
+817: Hồn ma Pôcôlô -- icon: 7355
+818: Capsule Halloween -- icon: 7356
+819: Cải trang Xuka -- icon: 7357
+820: Vé quay ngọc đen -- icon: 7389
+821: Vé quay ngọc vàng -- icon: 7390
+822: Cây thông -- icon: 7395
+823: Túi quà -- icon: 7396
+824: Cải trang Noel -- icon: 7426
+825: Cải trang Noel -- icon: 7430
+826: Cải trang Noel -- icon: 7428
+827: Cải trang Noel -- icon: 7435
+828: Mảnh Khủng long -- icon: 7467
+829: Mảnh Lợn lòi -- icon: 7468
+830: Mảnh Quỷ đất -- icon: 7469
+831: Mảnh Khủng long mẹ -- icon: 7470
+832: Mảnh Lợn lòi mẹ -- icon: 7471
+833: Mảnh Quỷ đất mẹ -- icon: 7472
+834: Mảnh Thằn lằn bay -- icon: 7473
+835: Mảnh Phi long -- icon: 7474
+836: Mảnh Quỷ bay -- icon: 7475
+837: Mảnh Lính độc nhãn -- icon: 7476
+838: Mảnh Lính độc nhãn -- icon: 7477
+839: Mảnh Sói xám -- icon: 7478
+840: Mảnh Trung úy Trắng -- icon: 7480
+841: Mảnh Ninja Áo Tím -- icon: 7481
+842: Mảnh Trung úy Xanh Lơ -- icon: 7479
+843: Cải trang Trâu vàng -- icon: 7489
+844: Cải trang Trâu đen -- icon: 7551
+845: Cải trang Trâu trắng -- icon: 7520
+846: Nón Trâu may mắn -- icon: 7585
+847: Nón Trâu may mắn -- icon: 7589
+848: Nón Trâu may mắn -- icon: 7587
+849: Pháo Thăng Thiên -- icon: 4548
+850: Cỏ tươi -- icon: 7594
+851: Cỏ tươi -- icon: 7594
+852: Cây trúc -- icon: 7597
+853: Cải trang Trâu Nâu -- icon: 7641
+854: Cải trang Trâu Nâu -- icon: 7645
+855: Cải trang Trâu Nâu -- icon: 7643
+856: Cải trang Trâu Đốm -- icon: 7600
+857: Cải trang Trâu Đốm -- icon: 7604
+858: Cải trang Trâu Đốm -- icon: 7602
+859: Mảnh Độc Nhãn -- icon: 1568
+860: Cải trang Mị Nương -- icon: 9631
+861: Hồng ngọc -- icon: 7743
+862: Cải trang Nobita -- icon: 7744
+863: Cải trang Xekô -- icon: 7808
+864: Cải trang Chaien -- icon: 7776
+865: Kiếm Z -- icon: 7842
+866: Avatar -- icon: 7847
+867: Avatar -- icon: 7846
+868: Avatar -- icon: 7843
+869: Capsule 1 sao -- icon: 7852
+870: Capsule 2 sao -- icon: 7853
+871: Capsule 3 sao -- icon: 7854
+872: Avatar Gohan 1 -- icon: 7855
+873: Avatar Gohan 2 -- icon: 7858
+874: Rùa con -- icon: 7861
+875: Cải trang Cadic -- icon: 7862
+876: Cải trang Gohan -- icon: 7894
+877: Cải trang Pocolo -- icon: 7926
+878: Cải trang Cooler vàng -- icon: 6587
+879: Cải trang Thống Chế Kilo -- icon: 6618
+880: Cua rang me -- icon: 8060
+881: Bạch tuộc nướng -- icon: 8061
+882: Tôm tẩm bột chiên xù -- icon: 8062
+883: Cải trang Black Gohan Rose -- icon: 8095
+884: Cải trang Hit -- icon: 4969
+885: CT Lích Tên béo -- icon: 8147
+886: Trứng vịt muối -- icon: 8130
+887: Gà quay nguyên con -- icon: 8129
+888: Bột mì -- icon: 7069
+889: Đậu xanh -- icon: 7070
+890: Bánh trung thu Gà quay -- icon: 8132
+891: Bánh trung thu thập cẩm -- icon: 8131
+892: Thỏ xám -- icon: 8139
+893: Thỏ trắng -- icon: 8146
+894: Avatar -- icon: 8201
+895: Avatar -- icon: 8205
+896: Avatar -- icon: 8203
+897: Rùa bay -- icon: 8210
+898: Cải trang Zamasu -- icon: 8211
+899: Kẹo một mắt -- icon: 8243
+900: Súp bí hắc ám -- icon: 8244
+901: Kẹo bàn tay -- icon: 8245
+902: Bánh gato nhện -- icon: 8246
+903: Hamburger sâu -- icon: 8247
+904: Cải trang Black Goku SSJ White -- icon: 8248
+905: Cải trang Siêu Thần Trái Đất -- icon: 8283
+906: Cải trang Mighty Mask -- icon: 8251
+907: Cải trang Siêu thần Namếc -- icon: 8315
+908: Ma phong ba -- icon: 8185
+909: Thần chết cute -- icon: 8200
+910: Bí ngô nhí nhảnh -- icon: 8192
+911: Cải trang Siêu Thần Xayda -- icon: 5087
+912: Cải trang Gohan áo xanh -- icon: 8347
+913: Cải trang Póc áo đỏ -- icon: 8379
+914: Cải trang Búp bê Arale -- icon: 8411
+915: Capsule Squid Game -- icon: 8443
+916: Lính bảo vệ tam giác -- icon: 8446
+917: Lính bảo vệ vuông -- icon: 8445
+918: Lính bảo vệ tròn -- icon: 8444
+919: Búp bê -- icon: 8472
+920: Gậy như ý -- icon: 8482
+921: Bông tai Porata -- icon: 7993
+922: Cải trang Goku Noel -- icon: 8483
+923: Cải trang Pico Noel -- icon: 8545
+924: Cải trang Ca đíc Noel -- icon: 8514
+925: Ngọc rồng băng 1 sao -- icon: 22551
+926: Ngọc rồng băng 2 sao -- icon: 22552
+927: Ngọc rồng băng 3 sao -- icon: 22553
+928: Ngọc rồng băng 4 sao -- icon: 22554
+929: Ngọc rồng băng 5 sao -- icon: 22555
+930: Ngọc rồng băng 6 sao -- icon: 22556
+931: Ngọc rồng băng 7 sao -- icon: 22557
+932: Cải trang Uub -- icon: 8586
+933: Mảnh vỡ bông tai -- icon: 32596
+934: Mảnh hồn bông tai -- icon: 8619
+935: Đá xanh lam -- icon: 8620
+936: Tuần lộc nhí -- icon: 8652
+937: Cải trang Mabư Noel -- icon: 8621
+938: Cải trang Goku thời trang -- icon: 8662
+939: Cải trang Pôcôlô thời trang -- icon: 8724
+940: Cải trang Ca Đíc thời trang -- icon: 8693
+941: Nón Hổ vàng -- icon: 8758
+942: Hổ mặp vàng -- icon: 8768
+943: Hổ mặp trắng -- icon: 8776
+944: Hổ mặp xanh -- icon: 8784
+945: Cải trang Goku Tarzan -- icon: 8785
+946: Nón Hổ trắng -- icon: 8818
+947: Nón Hổ xanh -- icon: 8824
+948: Cải trang Hổ vàng -- icon: 8828
+949: Thịt tươi -- icon: 7068
+950: Thịt tươi -- icon: 7068
+951: Cải trang Siêu Goku Tarzan -- icon: 8924
+952: Cải trang Hổ trắng -- icon: 8860
+953: Cải trang Hổ xanh -- icon: 8891
+954: Bó Hoa Hồng -- icon: 8933
+955: Bó Hoa Vàng -- icon: 8934
+956: Mảnh Đội trưởng Vàng -- icon: 8935
+957: Cải trang Goku võ sĩ -- icon: 8939
+958: Cải trang Pôcôlô võ sĩ -- icon: 9001
+959: Cải trang Cađíc võ sĩ -- icon: 8970
+960: Cờ trắng -- icon: 9066
+961: Cờ đen -- icon: 9065
+962: Androi Tiến sĩ -- icon: 14241
+963: Cap thời trang 7 ngày -- icon: 9109
+964: Androi 19 -- icon: 14186
+965: Androi 19 Tà ác -- icon: 14194
+966: Trái bóng -- icon: 9396
+967: Sao la -- icon: 9372
+968: Số 7 Goku -- icon: 9383
+969: Số 11 Gohan -- icon: 9387
+970: Số 6 Cađíc -- icon: 9385
+971: Số 2 Krilin -- icon: 9208
+972: Số 4 Thên Xin Hăng -- icon: 9326
+973: Số 10 Pôcôlô -- icon: 9207
+974: Số 1 Mabư -- icon: 9389
+975: Số 8 Biden -- icon: 9390
+976: Số 9 Quy lão Kamê -- icon: 9395
+977: Số 3 Poc -- icon: 9393
+978: Số 5 Pic -- icon: 9358
+979: Huy chương đồng -- icon: 9397
+980: Huy chương bạc -- icon: 9398
+981: Huy chương vàng -- icon: 9399
+982: Cúp vàng -- icon: 9402
+983: Cờ cổ động -- icon: 9403
+984: Capsule SEA games -- icon: 9109
+985: Cải trang Chill -- icon: 9405
+986: Cải trang Chill cấp 2 -- icon: 9142
+987: Đá bảo vệ -- icon: 9406
+988: Mở giới hạn vàng -- icon: 9432
+989: Cải trang Gohan Siêu Nhân -- icon: 9407
+990: Cải trang Biđen Siêu Nhân -- icon: 9433
+991: Cải trang Bản Cô Nương Siêu Nhân -- icon: 9458
+992: Nhẫn thời không sai lệch -- icon: 9067
+993: Giỏ thức ăn -- icon: 9489
+994: Vỏ ốc -- icon: 9602
+995: Cây kem -- icon: 9605
+996: Cá heo -- icon: 9608
+997: Con diều -- icon: 9611
+998: Diều rồng -- icon: 9614
+999: Mèo mun -- icon: 9624
+1000: Xiên cá -- icon: 9627
+1001: Phóng lợn -- icon: 9630
+1002: Cá nóc -- icon: 9595
+1003: Cá bảy màu -- icon: 9596
+1004: Cá diêu hồng -- icon: 9597
+1005: Xô cá xanh -- icon: 9598
+1006: Xô cá vàng -- icon: 9599
+1007: Ván lướt sóng -- icon: 9594
+1008: Cua đỏ -- icon: 9621
+1009: Rương Tranh ngọc Namếc -- icon: 5007
+1010: Cải trang Áo vịt cam -- icon: 9497
+1011: Cải trang Áo trắng hoa -- icon: 9528
+1012: Cải trang Nón rơm mùa hè -- icon: 9556
+1013: Kiếm ánh sáng -- icon: 9649
+1014: Rađa dò ngọc Namếc -- icon: 9651
+1015: Ngọc rồng Siêu Cấp -- icon: 9650
+1016: Cuồng Huyết -- icon: 20605
+1017: Thuốc mỡ Ipana đặc biệt -- icon: 9068
+1018: Cải trang Broly -- icon: 9718
+1019: Cải trang Broly -- icon: 9749
+1020: Cải trang Broly -- icon: 9780
+1021: Búa Mjolnir -- icon: 9815
+1022: Búa Stormbreaker -- icon: 9814
+1023: Quạt ba tiêu -- icon: 9816
+1024: Như Ý Kim Cô Bổng -- icon: 9704
+1025: Cửu Xỉ Đinh Ba -- icon: 9706
+1026: Nguyệt Nha Sản -- icon: 9707
+1027: Cửu Hoàn Thiên Tích Trượng -- icon: 9705
+1028: Dao răng cưa -- icon: 9708
+1029: Lọ nước phép -- icon: 32271
+1030: Cờ Hoa đăng -- icon: 9843
+1031: Cờ Hoa sen -- icon: 9844
+1032: Giấy màu -- icon: 9846
+1033: Lời chúc -- icon: 9847
+1034: Nến -- icon: 9848
+1035: Khung tre -- icon: 9845
+1036: Pháo hoa -- icon: 9849
+1037: Hoa đăng -- icon: 9850
+1038: Hoa đăng có lời chúc -- icon: 9851
+1039: Pet Thỏ ốm -- icon: 9973
+1040: Pet Thỏ mập -- icon: 9974
+1041: Thỏ hồng Bun ma -- icon: 9975
+1042: Thỏ đỏ Chi Chi -- icon: 9976
+1043: Thỏ đen Android 18 -- icon: 9977
+1044: Sách tuyệt kỹ 1 -- icon: 11563
+1045: Linh Hồn Khỉ -- icon: 24735
+1046: Pet Khỉ Bong Bóng -- icon: 9978
+1047: Lồng đèn lon -- icon: 9972
+1048: Áo Thiên Sứ -- icon: 10165
+1049: Áo Thiên Sứ -- icon: 10185
+1050: Áo Thiên Sứ -- icon: 10175
+1051: Quần Thiên Sứ -- icon: 10166
+1052: Quần Thiên Sứ -- icon: 10186
+1053: Quần Thiên Sứ -- icon: 10176
+1054: Găng Thiên Sứ -- icon: 10168
+1055: Găng Thiên Sứ -- icon: 10188
+1056: Găng Thiên Sứ -- icon: 10178
+1057: Giầy Thiên Sứ -- icon: 10167
+1058: Giầy Thiên Sứ -- icon: 10187
+1059: Giầy Thiên Sứ -- icon: 10177
+1060: Nhẫn Thiên Sứ -- icon: 10169
+1061: Nhẫn Thiên Sứ -- icon: 10189
+1062: Nhẫn Thiên Sứ -- icon: 10179
+1063: Avatar Thiên Sứ -- icon: 9979
+1064: Avatar Thiên Sứ -- icon: 10099
+1065: Avatar Thiên Sứ -- icon: 10039
+1066: Mảnh áo -- icon: 10197
+1067: Mảnh quần -- icon: 10198
+1068: Mảnh giầy -- icon: 10199
+1069: Mảnh nhẫn -- icon: 10201
+1070: Mảnh găng tay -- icon: 10200
+1071: Công thức -- icon: 10210
+1072: Công thức -- icon: 10212
+1073: Công thức -- icon: 10211
+1074: Đá nâng cấp cấp 1 -- icon: 10202
+1075: Đá nâng cấp cấp 2 -- icon: 10203
+1076: Đá nâng cấp cấp 3 -- icon: 10204
+1077: Đá nâng cấp cấp 4 -- icon: 10205
+1078: Đá nâng cấp cấp 5 -- icon: 10195
+1079: Đá may mắn cấp 1 -- icon: 10206
+1080: Đá may mắn cấp 2 -- icon: 10207
+1081: Đá may mắn cấp 3 -- icon: 10208
+1082: Đá may mắn cấp 4 -- icon: 10209
+1083: Đá may mắn cấp 5 -- icon: 10196
+1084: Công thức VIP -- icon: 10213
+1085: Công thức VIP -- icon: 10215
+1086: Công thức VIP -- icon: 10214
+1087: Tanjiro -- icon: 10216
+1088: Inosuke Hashibira -- icon: 10247
+1089: Inosuke -- icon: 10342
+1090: Zenitsu -- icon: 10278
+1091: Nezuko -- icon: 10311
+1092: Gậy Quy Lão -- icon: 10485
+1093: Đất trồng cây -- icon: 10478
+1094: Phân bón -- icon: 10479
+1095: Hạt mầm -- icon: 10480
+1096: Thuốc tăng trưởng -- icon: 10481
+1097: Chậu sứ -- icon: 10483
+1098: Hoa hồng xanh -- icon: 10482
+1099: Chậu hoa hồng xanh -- icon: 10484
+1100: Chậu hoa ăn thịt -- icon: 10486
+1101: Lời chúc -- icon: 10489
+1102: Lời chúc VIP -- icon: 10490
+1103: Marron -- icon: 10440
+1104: Poc satan -- icon: 10491
+1105: Bun ma phù thủy -- icon: 10522
+1106: Biden dracula -- icon: 10553
+1107: Pet Bí Ma Vương -- icon: 10589
+1108: Đinh ba Satan -- icon: 10600
+1109: Chổi phù thủy -- icon: 10601
+1110: Cánh thiên thần -- icon: 10602
+1111: Cánh thiên thần 2 -- icon: 10603
+1112: Cây nắp ấm -- icon: 10614
+1113: Cá Chà Bá -- icon: 10617
+1114: Pet Ma vàng phù thủy -- icon: 10597
+1115: Máy dò Ngọc rồng sự kiện -- icon: 434
+1116: Hòm Halloween -- icon: 10626
+1117: Thiệp Halloween -- icon: 10627
+1118: Khủng Long Bạo Chúa -- icon: 13088
+1119: Baby -- icon: 14600
+1120: Baby Khỉ -- icon: 23658
+1121: Buma Thám Hiểm -- icon: 14896
+1122: Balo Hỏa Kích -- icon: 20481
+1123: Cặp Sách Minh Trí -- icon: 20482
+1124: Calick Super Rose -- icon: 14952
+1125: P -- icon: 10635
+1126: 20 -- icon: 10636
+1127: 22 -- icon: 10637
+1128: Cờ logo Quatar 1 -- icon: 10638
+1129: Cờ logo Quatar 2 -- icon: 10639
+1130: Cờ giày vàng -- icon: 10640
+1131: Quả bóng siêu việt -- icon: 10664
+1132: Fan cuồng bóng đá -- icon: 10667
+1133: Fan gà nửa mùa -- icon: 10666
+1134: Thiệp World Cup -- icon: 10668
+1135: Capsule World Cup -- icon: 10678
+1136: Capsule World Cup VIP -- icon: 10679
+1137: Cờ GOAL -- icon: 10641
+1138: Cờ FIFA -- icon: 10642
+1139: Quả Bóng Vàng -- icon: 10643
+1140: Mèo mun đột biến -- icon: 10697
+1141: Phiếu giảm giá Black Friday -- icon: 4030
+1142: Bong bóng heo -- icon: 10706
+1143: Bùa nâng cấp -- icon: 1406
+1144: Phượng hoàng lửa -- icon: -32278
+1145: Cải trang Black goku ssj 3 White -- icon: 10711
+1146: Avatar Gohan White -- icon: 10686
+1147: Avatar Gohan White -- icon: 10686
+1148: Avatar Gohan White -- icon: 10707
+1149: Cánh thiên sứ hắc ám -- icon: 10694
+1150: Cuồng nộ 2 -- icon: 10716
+1151: Bổ khí 2 -- icon: 10715
+1152: Bổ huyết 2 -- icon: 10714
+1153: Giáp Xên bọ hung 2 -- icon: 10712
+1154: Ẩn danh 2 -- icon: 10717
+1155: Noel 2022 Goku -- icon: 10718
+1156: Noel 2022 Cađíc -- icon: 10749
+1157: Noel 2022 Pôcôlô -- icon: 10780
+1158: Chú lùn -- icon: 10840
+1159: Chú lùn -- icon: 10841
+1160: Chú lùn -- icon: 10842
+1161: Chú lùn -- icon: 10843
+1162: Chú lùn -- icon: 10844
+1163: Chú lùn -- icon: 10845
+1164: Chú lùn -- icon: 10846
+1165: Chuông đồng -- icon: 10847
+1166: Cá tuyết -- icon: 10848
+1167: Bánh quy -- icon: 10849
+1168: Kẹo đường -- icon: 10850
+1169: Kẹo người tuyết -- icon: 10851
+1170: Gói quà -- icon: 10852
+1171: Túi 7 chú lùn -- icon: 10853
+1172: Xe heo tuần lộc -- icon: 10855
+1173: Túi Mảnh Vỡ Thiên Sứ -- icon: 10854
+1174: Kimono -- icon: 10915
+1175: Kimono -- icon: 10973
+1176: Kimono -- icon: 10944
+1177: Mãng cầu -- icon: 10884
+1178: Quả dừa -- icon: 10885
+1179: Đu đủ -- icon: 10886
+1180: Quả xoài -- icon: 10887
+1181: Trái sung -- icon: 10888
+1182: Mâm ngũ quả -- icon: 10889
+1183: Bao lì xì rồng -- icon: 12401
+1184: Gói quà đặc biệt -- icon: 12397
+1185: Cành mai -- icon: 10899
+1186: Cành đào -- icon: 10903
+1187: Hộp quà Tết 2025 -- icon: 12398
+1188: Pet mèo đen đuôi vàng -- icon: 10877
+1189: Xúc xích xông khói -- icon: 10890
+1190: Dĩa thức ăn cho mèo -- icon: 10891
+1191: Thiệp chúc tết -- icon: 10893
+1192: Thiệp chúc tết -- icon: 10894
+1193: Thiệp chúc tết -- icon: 10895
+1194: Phiếu bé ngoan -- icon: 11007
+1195: Xí muội Hoa đào -- icon: 10905
+1196: Xí muội Hoa mai -- icon: 10904
+1197: Bóng Vịt Vàng -- icon: 10876
+1198: Nón mèo -- icon: 10910
+1199: Nón mèo -- icon: 10914
+1200: Nón mèo -- icon: 10912
+1201: Karin Kid Lân -- icon: 11008
+1202: Pet mèo trắng đuôi vàng -- icon: 11040
+1203: Pet mèo trắng đuôi vàng -- icon: 11040
+1204: Mảnh Rồng thần Namếc -- icon: 11048
+1205: Drabura Frost -- icon: 11053
+1206: Trái tim Valentine -- icon: 11047
+1207: Pet Minion -- icon: 9709
+1208: Bunma tóc xanh neon -- icon: 11153
+1209: Bunma tóc nâu băng đô -- icon: 11157
+1210: Bunma tóc tím thắt bím -- icon: 11161
+1211: Sách tuyệt kỹ 1 -- icon: 11567
+1212: Sách tuyệt kỹ 1 -- icon: 11565
+1213: Pet mèo Hoàng Thượng -- icon: 11163
+1214: Cơm nếp -- icon: 11195
+1215: Ván cơm nếp -- icon: 11196
+1216: Tệp cơm nếp -- icon: 11197
+1217: Lá dong -- icon: 11198
+1218: Sợi Cói -- icon: 11199
+1219: Tệp bánh chưng -- icon: 11200
+1220: Ngà voi -- icon: 11203
+1221: Cựa gà -- icon: 11204
+1222: Hồng mao -- icon: 11205
+1223: Bóng khí Gas -- icon: 11216
+1224: Pet Voi Chín Ngà -- icon: 11232
+1225: Pet Gà Chín Cựa -- icon: 11233
+1226: Pet Ngựa Chín Hồng mao -- icon: 11234
+1227: Hộp quà thường -- icon: 11201
+1228: Rương thần linh tự chọn -- icon: -32646
+1229: Bí kíp tuyệt kỹ -- icon: 11238
+1230: Hào Quang Rực Rỡ -- icon: 11239
+1231: Gậy thượng đế -- icon: 11245
+1232: Bình chứa nhỏ -- icon: 11192
+1233: Nồi cơm điện -- icon: 11173
+1234: Cải trang Pic Thợ Lặn -- icon: 11293
+1235: Cải trang Poc Bikini -- icon: 11259
+1236: Cải trang King Kong Sành Điệu -- icon: 11325
+1237: Cành khô -- icon: 11246
+1238: Nước Suối Tinh Khiết -- icon: 11247
+1239: Gỗ Lớn -- icon: 11248
+1240: Que đốt -- icon: 11249
+1241: Bồn tắm gỗ -- icon: 11250
+1242: Bồn tắm vàng -- icon: 11251
+1243: Pet bọ cánh cứng -- icon: 11371
+1244: Pet ngài đêm -- icon: 11372
+1245: Bọ Kiến Vương Hai Sừng -- icon: 11252
+1246: Bọ Hung Tê Giác -- icon: 11253
+1247: Bọ Kẹp Kìm -- icon: 11254
+1248: Bọ Cánh Cứng -- icon: 11255
+1249: Ngài Đêm -- icon: 11256
+1250: Hũ Mật Ong -- icon: 11257
+1251: Vợt Bắt Bọ -- icon: 11258
+1252: Ve Sầu Xên -- icon: 11373
+1253: Ve Sầu Xên Tiến Hóa -- icon: 11374
+1254: Búa hắc hường -- icon: 11422
+1255: Cải trang Mabư Còm -- icon: 11455
+1256: Pet heo bướm -- icon: 11462
+1257: Xe triều đình -- icon: 11463
+1258: Hồn ma -- icon: 11471
+1259: Bình phép -- icon: 11472
+1260: Lọ nước hồi sinh -- icon: 11473
+1261: Bùa hồi sinh -- icon: 11474
+1262: Lích Tên -- icon: 11475
+1263: Siêu Lích Tên -- icon: 11476
+1264: Máy dò linh hồn -- icon: 11493
+1265: Yajirobe Zoro -- icon: 11526
+1266: Avatar Gohan sẹo -- icon: 10680
+1267: Avatar Gohan sẹo -- icon: 11477
+1268: Avatar Gohan sẹo -- icon: 10680
+1269: Avatar Gohan Blue sẹo -- icon: 10682
+1270: Avatar Gohan Blue sẹo -- icon: 11480
+1271: Avatar Gohan Blue sẹo -- icon: 10682
+1272: Đài sen hồng -- icon: 11527
+1273: Đài sen vàng -- icon: 11528
+1274: Cải trang Cumber -- icon: 11529
+1275: Cải trang Cumber Supper -- icon: 11530
+1276: Cải trang Nguyệt thần -- icon: 11531
+1277: Cải trang Nhật thần -- icon: 11641
+1278: Sách tuyệt kỹ 2 -- icon: 11564
+1279: Sách tuyệt kỹ 2 -- icon: 11568
+1280: Sách tuyệt kỹ 2 -- icon: 11566
+1281: Trang sách cũ -- icon: 11570
+1282: Bìa sách -- icon: 11571
+1283: Cuốn sách cũ -- icon: 11569
+1284: Bùa giám định -- icon: 11573
+1285: Kìm bấm giấy -- icon: 11572
+1286: Kẻ thao túng sói -- icon: 11611
+1287: Nước anh bao -- icon: 11609
+1288: Chiến thần khóa nick -- icon: 11607
+1289: Đại gia mới nhú -- icon: 11608
+1290: Trùm ước rồng -- icon: 11618
+1291: Trùm săn Boss -- icon: 11617
+1292: Thánh đập đồ +7 -- icon: 11615
+1293: Cao thủ siêu hạng -- icon: 11614
+1294: Nông dân chăm chỉ -- icon: 11612
+1295: Ông thần ve chai -- icon: 11613
+1296: Bị móc sạch túi -- icon: 11606
+1297: Ăn bám trà xanh -- icon: 11605
+1298: Chuyên gia lượm nhặt -- icon: 9399
+1299: Fan cứng -- icon: 11610
+1300: Thánh ở dơ -- icon: 11616
+1301: Cờ khỉ hoàng đế -- icon: 11678
+1302: Cải trang Sa tăng -- icon: 11621
+1303: Lồng đèn thỏ trắng -- icon: 11679
+1304: Kiếm gỗ -- icon: 11674
+1305: Ánh trăng tròn -- icon: 11673
+1306: Bánh dẻo thỏ cấp 1 -- icon: 11675
+1307: Bánh dẻo thỏ cấp 2 -- icon: 11676
+1308: Bánh dẻo thỏ cấp 3 -- icon: 11677
+1309: Bunma Ả rập Xê út -- icon: 11680
+1310: Thỏ ngọc -- icon: 11712
+1311: Lồng đèn treo -- icon: 11713
+1312: Hạt sen -- icon: 11714
+1313: Bánh trung thu Hạt sen -- icon: 11715
+1314: Hộp giấy -- icon: 11717
+1315: Túi giấy -- icon: 11716
+1316: Giỏ bánh trung thu -- icon: 11718
+1317: Giỏ bánh trung thu độc đáo -- icon: 11719
+1318: Pet Mông Quỷ -- icon: 11726
+1319: Sách đấm Dragon -- icon: 644
+1320: Sách Kamejoko -- icon: 651
+1321: Thái Dương Hạ San -- icon: 658
+1322: Kaioken -- icon: 716
+1323: Quả cầu Kênh Khi -- icon: 717
+1324: Sách Dịch Chuyển -- icon: 3783
+1325: Sách Thôi Miên -- icon: 3782
+1326: Sách đấm Demon -- icon: 665
+1327: Sách Masenko -- icon: 672
+1328: Sách học Trị thương -- icon: 1090
+1329: Makankosappo -- icon: 723
+1330: Đẻ trứng -- icon: 722
+1331: Sách Biến Sôcôla -- icon: 3780
+1332: Sách Liên hoàn -- icon: 3778
+1333: Sách đấm Galick -- icon: 679
+1334: Sách Antomic -- icon: 686
+1335: Tái tạo năng lượng -- icon: 1097
+1336: Hóa khỉ khổng lồ -- icon: 718
+1337: Bom hi sinh -- icon: 2248
+1338: Sách Trói -- icon: 3779
+1339: Sách Huýt Sáo -- icon: 3781
+1340: Khiên năng lượng -- icon: 3784
+1341: Sách Super Kamejoko -- icon: 11162
+1342: Sách Ma phong ba -- icon: 11194
+1343: Sách Cađíc liên hoàn chưởng -- icon: 11193
+1344: Con Cat hường -- icon: 11727
+1345: Thú cưỡi mèo kéo xương -- icon: 11728
+1346: Thú cưỡi Xe bí ngô -- icon: 11730
+1347: Pet Mèo Phù Thủy -- icon: 11729
+1348: Giỏ đựng ngọc bí -- icon: 11748
+1349: Giỏ đựng -- icon: 17452
+1350: Kẹo não người -- icon: 11737
+1351: Dây buộc -- icon: 11738
+1352: Bó Hoa Ma Quỷ -- icon: 11739
+1353: Giỏ kẹo kinh dị -- icon: 11740
+1354: Giấy trang trí Halloween -- icon: 17453
+1355: Giỏ kẹo Bí Ngô -- icon: 17451
+1356: Hộp Kẹo Ma Quỷ -- icon: 11743
+1357: Kẹo bí ngô -- icon: 11749
+1358: Cờ hồn Mabư -- icon: 11747
+1359: Cờ hồn Xên Bọ Hung -- icon: 11746
+1360: Cờ Ma đèn nhảy múa -- icon: 11744
+1361: Cờ Ma đèn hút hồn -- icon: 11745
+1362: Cải trang Thầy giáo Ca Lích -- icon: 11760
+1363: Thú cưỡi con Cat hường -- icon: 11792
+1364: Picolo1 -- icon: 17023
+1365: Picolo2 -- icon: 17029
+1366: Picolo3 -- icon: 17036
+1367: Picolo4 -- icon: 17041
+1368: Picolo5 -- icon: 17054
+1369: Hộp trà -- icon: 28205
+1370: Hộp trà hoa cúc -- icon: 28204
+1371: Cải trang đệ tử Tí -- icon: 11878
+1372: Bao bì thiệp -- icon: 11800
+1373: Mảnh giấy -- icon: 11801
+1374: Keo dán -- icon: 11802
+1375: Lời chúc -- icon: 11803
+1376: Thiệp chúc thường -- icon: 11804
+1377: Thiệp chúc đặc biệt -- icon: 28208
+1378: Cải trang Thầy giáo Cađíc -- icon: 11913
+1379: Cải trang Thầy giáo Pô cô lô -- icon: 11946
+1380: Cải trang đệ tử Sửu -- icon: 11979
+1381: Cải trang đệ tử Dần -- icon: 12090
+1382: Kéo tỉa hoa đặc biệt -- icon: 11807
+1383: Cải trang Thầy giáo Raddit -- icon: 12024
+1384: Cải trang Thầy giáo Goku -- icon: 12057
+1385: Cải trang Thầy giáo Quy Lão -- icon: 11844
+1386: Bút chì hồng -- icon: 11879
+1387: Kéo tỉa hoa -- icon: 28197
+1388: Bó hoa hồng -- icon: 28195
+1389: Avatar Cử nhân -- icon: 11989
+1390: Avatar Cử nhân -- icon: 11991
+1391: Avatar Cử nhân -- icon: 11990
+1392: VIP1 -- icon: -32640
+1393: VIP2 -- icon: -32639
+1394: VIP3 -- icon: -32638
+1395: Đóa hoa hồng -- icon: 11806
+1396: Cải trang Super Píc -- icon: 5932
+1397: Phiếu Nội Tại -- icon: 12550
+1398: Xu Hải Tắc -- icon: 22721
+1399: Bản Đồ Kho báu -- icon: 20617
+1400: Rương găng tay -- icon: 5007
+1401: Rương áo -- icon: 5007
+1402: Rương quần -- icon: 5007
+1403: Rương bí kíp tuyệt kỹ -- icon: 5007
+1404: Mỹ Hầu Vương -- icon: 24000
+1405: Luffy Gear 4 -- icon: 22450
+1406: JoyBoy -- icon: 22500
+1407:   -- icon: 0
+1408: Hồi skill -- icon: 1089
+1409: Phản sát thương -- icon: 10553
+1410: Phản sát thương 2 -- icon: 10553
+1411: Phản sát thương 3 -- icon: 10553
+1412: Kamejoko -- icon: 10553
+1413: Kamejoko 2 -- icon: 10553
+1414: Pet Shiba -- icon: 12096
+1415: Cải trang Dr Myuu -- icon: 12098
+1416: Vegeta -- icon: 14376
+1417: Vegeta SSJ -- icon: 14377
+1418: Vegeta SSJ 2 -- icon: 14378
+1419: Vegeta SSJ 2 Majin -- icon: 14379
+1420: Vegeta SSJ 3 -- icon: 14380
+1421: Vegeta SSJ GOD Blue -- icon: 14381
+1422: Sao pha lê lục cấp 2 -- icon: 12237
+1423: Hematite -- icon: 11759
+1424: Ông Già Noel Goku -- icon: 12099
+1425: Anti phong ấn -- icon: 11474
+1426: Baby Three Brown -- icon: 14795
+1427: Baby Three Rose -- icon: 14796
+1428: Baby Three Green -- icon: 14797
+1429: Baby Three Panda -- icon: 14798
+1430: Hộp Mù Baby Three -- icon: 14831
+1431: Sao pha lê vàng lấp lánh -- icon: 12186
+1432: Sao pha lê lục lấp lánh -- icon: 12187
+1433: Sao pha lê đen lấp lánh -- icon: 12190
+1434: Sao pha lê trắng lấp lánh -- icon: 12189
+1435: Pet chim cánh cụt -- icon: 12138
+1436: ChiChi Tuần Lộc -- icon: 12173
+1437: Bông Băng golden -- icon: 12223
+1438: Dùi đục -- icon: 12139
+1439: Đá mài -- icon: 12140
+1440: Rương sao pha lê -- icon: 12180
+1441: Hematite (khóa) -- icon: 11759
+1442: Cải trang Super Xayda God -- icon: 12305
+1443: Phượng hoàng băng -- icon: 12324
+1444: Mũi cà rốt -- icon: 12175
+1445: Tảng tuyết -- icon: 12174
+1446: Tay gỗ -- icon: 12176
+1447: Khăn choàng -- icon: 12177
+1448: Người tuyết -- icon: 12178
+1449: Người tuyết băng giá -- icon: 12179
+1450: Cải trang Broly Base -- icon: 12272
+1451: Nón Noel -- icon: 12314
+1452: Pet Ông già Noel -- icon: 12313
+1453: Rương sao pha lê VIP -- icon: 12180
+1454: Cải trang Super Black Goku Rose -- icon: 5173
+1455: Quả bóng tuyết -- icon: 12315
+1456: Enma -- icon: 12321
+1457: Vip4 -- icon: -32637
+1458: Pet Shiba đeo nơ -- icon: 12333
+1459: Chuông -- icon: 12316
+1460: Quả châu -- icon: 12325
+1461: Ngôi sao -- icon: 12323
+1462: Dây kim tuyến -- icon: 12318
+1463: Móc treo Noel -- icon: 12322
+1464: Kẹo giáng sinh -- icon: 4432
+1465: Máy bay trực thăng Noel -- icon: 12328
+1466: Tuần lộc Machine -- icon: 12320
+1467: Gấu bắc cực -- icon: 12319
+1468: Thú cưỡi Rồng PiLong -- icon: 12551
+1469: Avatar mũ rồng -- icon: 12341
+1470: Avatar mũ rồng -- icon: 12345
+1471: Avatar mũ rồng -- icon: 12343
+1472: Dây pháo -- icon: 12329
+1473: Câu đối -- icon: 12334
+1474: Dây treo bánh -- icon: 12335
+1475: Đèn lồng treo cây -- icon: 12336
+1476: Cải trang Bunma rực rỡ -- icon: 12388
+1477: Thỏi vàng bay -- icon: 12400
+1478: Cờ bao lì xì -- icon: 12389
+1479: Cờ dây pháo -- icon: 12402
+1480: Mì thanh long -- icon: 12395
+1481: Cơm gà quay -- icon: 12396
+1482: Pet rồng Pikachu thanh long -- icon: 12548
+1483: Cải trang Bunma thanh lịch -- icon: 12541
+1484: Cải trang Thần tài -- icon: 12506
+1485: Cải trang Thần tài -- icon: 12508
+1486: Cải trang Thần tài -- icon: 12507
+1487: Cá chép rồng -- icon: 12549
+1488: King of Souls -- icon: 13107
+1489: Quạ Đen -- icon: 13099
+1490: Wario Souls -- icon: 13105
+1491: Fire Souls -- icon: 13103
+1492: Ice Souls -- icon: 13101
+1493: Thần Chết -- icon: 15062
+1494: Thần Chết Xanh -- icon: 15064
+1495: Phịch Thủ  -- icon: 22199
+1496: Thỏ Thành Tinh -- icon: 28892
+1497: Pet rồng con thần tài -- icon: 12558
+1498: Cải trang Goku Dragon -- icon: 12653
+1499: Cải trang Pôcôlô Dragon -- icon: 12657
+1500: Cải trang Cađíc Dragon -- icon: 12655
+1501: Hộp quà Lucky 2024 -- icon: 6983
+1502: Thanh Long Yển Nguyệt đao -- icon: 12658
+1503: CT Lý Tiểu Nương hầu gái xanh -- icon: 12692
+1504: CT Lý Tiểu Nương hầu gái hồng -- icon: 12758
+1505: Giấy màu -- icon: 9846
+1506: Hộp đựng quà -- icon: 12759
+1507: Sôcôla Trái Tim -- icon: 12760
+1508: Hoa hồng giấy -- icon: 10482
+1509: Nơ trang trí -- icon: 12761
+1510: Hộp quà nhẹ nhàng -- icon: 12762
+1511: Hộp quà chỉn chu -- icon: 12763
+1512: CT Lý Tiểu Nương Bikini -- icon: 12725
+1513: Song mã hoàng gia -- icon: 12769
+1514: Em xinh, em đẹp -- icon: 12768
+1515: Chậu hoa hồng -- icon: 12774
+1516: Hộp Mù Tình Yêu -- icon: 10892
+1517: Sát thương chuẩn -- icon: 12766
+1518: Sát thương chuẩn 2 -- icon: 12767
+1519: Bong bóng thiên thần -- icon: 12783
+1520: Bong bóng hoa hồng -- icon: 12784
+1521: Thiệp mừng 8-3 -- icon: 11805
+1522: Bùa Trí tuệ Đệ Tử -- icon: 1403
+1523: Tự động luyện tập 2 -- icon: 4387
+1524: Tự động luyện tập 3 -- icon: 4387
+1525: Túi hạt giống Hoa Hồng -- icon: 12764
+1526: Đất trồng cây -- icon: 10478
+1527: Ống tre nước -- icon: 12765
+1528: Chậu đất -- icon: 10483
+1529: Thuốc tăng trưởng -- icon: 10481
+1530: Bông hoa hồng -- icon: 5206
+1531: Cánh thiên thần 3 -- icon: 12833
+1532: Rađa kho báu -- icon: 12834
+1533: Chuột mặp -- icon: 12831
+1534: Thuyền Âu Lạc -- icon: 12844
+1535: Thỏi vàng -- icon: 4028
+1536: Hộp quà Set kích hoạt -- icon: 11201
+1537: Songoku -- icon: 18618
+1538: Songoku SSJ2 -- icon: 18596
+1539: Bụi tre -- icon: 12843
+1540: Songoku Rose -- icon: 19535
+1541: Môtô Bun ma -- icon: 12864
+1542: Songoku Blue -- icon: 19529
+1543: Songoku Bản Năng -- icon: 19541
+1544: vegeta -- icon: 18602
+1545: Ssj vegeta -- icon: 19500
+1546: Vegeta Rose -- icon: 19507
+1547: Vegeta Blue -- icon: 19513
+1548: Vegeta tà ác -- icon: 19518
+1549: Fide Nhí -- icon: 13305
+1550: Pet Godzilla -- icon: 12852
+1551: Pet Kong -- icon: 12853
+1552: Xiên nướng -- icon: 12865
+1553: CT Goku SSJ4 -- icon: 12898
+1554: Tàu ngầm 19 Cam -- icon: 12934
+1555: Tàu ngầm 19 Vàng -- icon: 12933
+1556: Bánh chưng Lang Liêu -- icon: 11200
+1557: CT Hắc Mị Nương -- icon: 12901
+1558: Tem chứng nhận Mai An Tiêm -- icon: 12935
+1559: Capsule 1 món kích hoạt -- icon: 7223
+1560: Rương ngọc rồng -- icon: 12846
+1561: Chìa khóa vàng -- icon: 12845
+1562: Mặt trời tí hon -- icon: 12953
+1563: Ván bay té nước -- icon: 12996
+1564: Pet Po -- icon: 12997
+1565: Bản đồ truyền thuyết -- icon: 12954
+1566: CT Lích Tên béo -- icon: 8147
+1567: CT Frieren -- icon: 12987
+1568: Pet Shimo -- icon: 12993
+1569: Kho báu hải tặc -- icon: 12846
+1570: Chìa khóa bạc -- icon: 12847
+1571: Gậy phép của Frieren -- icon: 13006
+1572: Goku bay -- icon: 12998
+1573: Xe tăng Santa -- icon: 12999
+1574: Cánh sấm sét -- icon: 13032
+1575: Pháo bông -- icon: 4548
+1576: Pháo bông VIP -- icon: 4548
+1577: Cánh sấm sét hoàng kim -- icon: 13046
+1578: Cân đẩu vân -- icon: 13053
+1579: 1 sao -- icon: 13063
+1580: 2 sao -- icon: 13118
+1581: 3 sao -- icon: 13080
+1582: 4 sao -- icon: 13090
+1583: 5 sao -- icon: 13099
+1584: 6 sao -- icon: 13108
+1585: 7 sao -- icon: 13117
+1586: Super -- icon: 13175
+1587: CT Goku SSJ3 -- icon: 13209
+1588: CT Goku -- icon: 17
+1589: CT Goku SSJ -- icon: 1330
+1590: CT Goku SSJ Blue -- icon: 13223
+1591: Hộp quà Goku Day -- icon: 11006
+1592: Hộp quà Goku Day VIP -- icon: 11202
+1593: CT Goku SSJ God -- icon: 13298
+1594: Hộp quà Goku Day -- icon: 11201
+1595: CT Goku SSJ2 -- icon: 13215
+1596: Pet Albart -- icon: 13276
+1597: Pet Albart Cup -- icon: 13277
+1598: Trực thăng thỏ -- icon: 13176
+1599: CT Fide nhí -- icon: 13302
+1600: CT Xên nhí -- icon: 13304
+1601: CT Mabư nhí -- icon: 13303
+1602: CT Android 21 kid -- icon: 13430
+1603: Tên lửa cá mập -- icon: 13432
+1604: CT Sư -- icon: 13303
+1605: Black Fide -- icon: 20634
+1606: Fide Gold -- icon: 31670
+1607: Người máy fide -- icon: 31711
+1608: Hộp quà thiếu nhi -- icon: 12762
+1609: Kem trái cây -- icon: 9605
+1610: Que kem -- icon: 13444
+1611: Pet Minion Otto -- icon: 13451
+1612: Khúc mía -- icon: 13466
+1613: Nước đá -- icon: 13465
+1614: Ly mía khổng lồ -- icon: 13462
+1615: Ly mía thơm -- icon: 13463
+1616: Ly mía sầu riêng -- icon: 13464
+1617: Cá nóc nâu -- icon: 13468
+1618: Cá nóc vàng -- icon: 13467
+1619: Túi nước mía -- icon: 13258
+1620: Pet Baby Shark -- icon: 13487
+1621: Pet Baby Shark -- icon: 13487
+1622: Bánh bao -- icon: 13440
+1623: Trái bóng Euro -- icon: 13500
+1624: Cup Euro -- icon: 13505
+1625: Tivi bay -- icon: 13506
+1626: Thẻ trọng tài -- icon: 13538
+1627: TT -- icon: 13539
+1628: Bùa x2 tn đệ tử -- icon: 13540
+1629: Pet Capybara đeo ba lô -- icon: 13542
+1630: Pet Capybara xì mũi -- icon: 13541
+1631: Pet Zịt vàng bối rối -- icon: 13571
+1632: CT Himmel -- icon: 13604
+1633: Pet Mini Desutoron Gas -- icon: 13617
+1634: Cápsule Vỡ -- icon: 13560
+1635: Cỏ bốn lá -- icon: 13618
+1636: Sao Kỳ Ngộ -- icon: 12323
+1637: Thay chiêu 1 đệ -- icon: 20575
+1638: Cánh Thiên thần - Ác quỷ -- icon: 14271
+1639: Thay chiêu 2 Đệ -- icon: 20573
+1640: Cuộn Triệu Hồi -- icon: 22048
+1641: Hồn Linh thú -- icon: 22059
+1642: RoBo Nổi Giận -- icon: 22742
+1643: Mèo ai Cập -- icon: 21947
+1644: Mèo Lôi -- icon: 22748
+1645: Mèo Thiện Xạ -- icon: 21941
+1646: Mèo Idol -- icon: 21963
+1647: Mèo Phù Thủy -- icon: 21949
+1648: Mèo Băng Giá -- icon: 21951
+1649: Mèo Ác Ma -- icon: 21945
+1650: Mèo Hỏa Thần -- icon: 21943
+1651: Mèo Moon -- icon: 21939
+1652: Mèo Lớp Trưởng -- icon: 21957
+1653: Mèo Bac Học -- icon: 21959
+1654: Pet Cerberus -- icon: 13631
+1655: Mèo Ghost -- icon: 21955
+1656: Khoáng tái chế -- icon: 13633
+1657: CT Gohan đi biển -- icon: 13696
+1658: Đầu trâu -- icon: 13649
+1659: Đầu trâu -- icon: 13657
+1660: Đầu trâu -- icon: 13641
+1661: Mặt ngựa -- icon: 13653
+1662: Mặt ngựa -- icon: 13661
+1663: Mặt ngựa -- icon: 13645
+1664: Mèo May Mắn -- icon: 21953
+1665: Túi đựng vỏ Xên bọ hung -- icon: 13748
+1666: Rađa dò vỏ Xên -- icon: 2758
+1667: CT Gohan kính mát -- icon: 13732
+1668: Pet Capybara hồng -- icon: 13740
+1669: Balo Capybara -- icon: 13743
+1670: Balo Capybara hồng -- icon: 13746
+1671: Rương mùa hè -- icon: 12846
+1672: Sầu riêng 6 múi -- icon: 13747
+1673: Tay nhanh hơn não -- icon: 13634
+1674: CT Pikkon -- icon: 13798
+1675: Lồng đèn kéo quân NRO -- icon: 13761
+1676: Phong hỏa luân -- icon: 13762
+1677: Xe xanh Chi Chi -- icon: 13801
+1678: Xe đỏ Bun ma -- icon: 13800
+1679: Cờ Olympic -- icon: 13806
+1680: Hỏa tiêm thương -- icon: 13852
+1681: Cờ Hải Ly xe máy -- icon: 13879
+1682: Pet Hải Ly -- icon: 13877
+1683: Pet Hải Ly Ong Vàng -- icon: 13878
+1684: CT lân -- icon: 13914
+1685: CT rồng -- icon: 13947
+1686: Pet Thỏ Ú -- icon: 13953
+1687: Cờ Goku bay -- icon: 13952
+1688: Cờ Hắc Vô Thường -- icon: 13052
+1689: Cờ Bạch Vô Thường -- icon: 13049
+1690: Phiếu đổi Cápsule -- icon: 13948
+1691: Bùa bình an -- icon: 1409
+1692: Bùa may mắn -- icon: 1407
+1693: CT Cađíc SSJ4 -- icon: 13992
+1694: Labubu -- icon: 13995
+1695: Mèo Chữa Lành -- icon: 21965
+1696: Hộp quà tháng 9 VIP -- icon: 11202
+1697: CT Gogeta -- icon: 14047
+1698: CT Urôn Trư Bát Giới -- icon: 14082
+1699: Bồ cào 9 răng -- icon: 14080
+1700: CT Hằng Nga Thanh Vân -- icon: 14115
+1701: Hộp bánh Trung Thu đặc biệt -- icon: 11717
+1702: Lưỡi hái -- icon: 14010
+1703: Hộp SKH Thần Linh -- icon: 12762
+1704: Hộp SKH Hủy Diệt -- icon: 12762
+1705: Xu Donuts -- icon: 14116
+1706: Hoa hồng -- icon: 11811
+1707: Ngọc Pháp sư -- icon: 9212
+1708: Bùa giải Pháp sư -- icon: 9372
+1709: Đá siêu hóa -- icon: 20898
+1710: Hổ Phách -- icon: 13633
+1711: Đế Vương Thạch -- icon: 22641
+1712: Hỏa Hồn Thạch -- icon: 22642
+1713: Thiên Mệnh Thạch -- icon: 22643
+1714: Huyết Tinh Thạch -- icon: 22644
+1715: Linh Vân Thạch -- icon: 22645
+1716: Mịch Lâm Thạch -- icon: 22646
+1717: Thiên Nguyệt thạch -- icon: 22647
+1718: Pha lê xanh -- icon: 20607
+1719: Pha lê tím -- icon: 20608
+1720: Pha lê hồng -- icon: 20609
+1721: Pha lê đỏ -- icon: 20610
+1722: Pha lê trắng -- icon: 20614
+1723: Đá Hoàng Kim -- icon: 20633
+1724: Tinh Ấn -- icon: 21969
+1725: Nguyệt Ấn -- icon: 21970
+1726: Nhật Ấn -- icon: 21971
+1727: Bình nước thánh x5 -- icon: 21878
+1728: Bình nước thánh x7 -- icon: 21879
+1729: Bình nước thánh x10 -- icon: 21880
+1730: Bình nước thánh x15 -- icon: 21876
+1731: Bình nước thánh x2 -- icon: 21881
+1732: Hộp Thạch anh tím -- icon: 20631
+1733: Hộp Đá Rubi -- icon: 20631
+1734: Hộp Đá titan -- icon: 20631
+1735: Hộp Đá saphia -- icon: 20631
+1736: Hộp Đá lục bảo -- icon: 20631
+1737: Cẩu hỏa 3 đầu -- icon: 13628
+1738: Hộp ngọc rồng 3 sao -- icon: 21873
+1739: Đá nâng cấp đệ -- icon: 22788
+1740: Đá Nâng Kick Hoạt -- icon: 20611
+1741: Quy Lão noel -- icon: 0
+1742: Mèo Cô hồn -- icon: 7157
+1743: Pet Quy Lão Noel -- icon: 6111
+1744: Mèo Nữ thần War -- icon: 7155
+1745: Giáp Luyện Tập cấp 4 -- icon: 14260
+1746: Trunk Kid -- icon: 1346
+1747: Trunk Blue -- icon: 32111
+1748: Supper Trunk -- icon: 32114
+1749: Supper Trunk S -- icon: 20945
+1750: Supper Trunk SS -- icon: 20947
+1751: Supper Blue Trunk -- icon: 20913
+1752: Kid Namec -- icon: 8724
+1753: Siêu Namec -- icon: 8315
+1754: Siêu Namec S -- icon: 25984
+1755: Siêu Namec SS -- icon: 26240
+1756: Siêu Namec SSR -- icon: 24677
+1757: Namec Tối Thượng -- icon: 28945
+1758: Broly Base -- icon: 12272
+1759: Super Broly Base -- icon: 9208
+1760: Super Broly Blue -- icon: 9326
+1761: Broly Super -- icon: 14842
+1762: Broly Anrgy -- icon: 14677
+1763: Broly Quan Vũ -- icon: 14536
+1764: Kami -- icon: 28976
+1765: Oren -- icon: 29008
+1766: KamiOren -- icon: 29040
+1767: Túi Đá pháp sư -- icon: 21872
+1768: Hộp chứa nguyên tổ -- icon: 12826
+1769: Hộp chứa nguyên tố  -- icon: 12826
+1770: Hộp chứa nguyên tố -- icon: 12826
+1771: Linh Thú Truyền Kỳ -- icon: 28890
+1772: Kaio -- icon: 21973
+1773: Toppo -- icon: 20092
+1774: Moro -- icon: 21458
+1775: Hắc Hóa Broly -- icon: 30715
+1776: KID Love -- icon: 22750
+1777: Fire Dragon -- icon: 22856
+1778: Robo boxing -- icon: 22740
+1779: Minato -- icon: 21967
+1780: Hắc Broly -- icon: 30784
+1781: Siêu Hit -- icon: 30209
+1782: Blue Broly  -- icon: 32272
+1783: Chú bồ đội  -- icon: 23596
+1784: Chú bồ đội siêu việt -- icon: 24307
+1785: Ghost Rider nhí -- icon: 15329
+1786: Đổi Đệ Siêu Cấp -- icon: 20618
+1787: Bộc Phá sức mạnh -- icon: 20603
+1788: 2000 VNĐ -- icon: 31798
+1789: 5000 VNĐ -- icon: 31799
+1790: 10.000 VNĐ -- icon: 31800
+1791: 20.000 VNĐ -- icon: 31801
+1792: 50.000 VNĐ -- icon: 31802
+1793: 100.000 VNĐ -- icon: 31803
+1794: 200.000 VNĐ -- icon: 31804
+1795: 500.000 VNĐ -- icon: 31805
+1796: Thẻ Đen -- icon: 31807
+1797: Siêu Hit -- icon: 26144
+1798: Siêu Quy Lão -- icon: 25835
+1799: Siêu Jren -- icon: 26080
+1800: Hắc Thạch -- icon: 22644
+1801: Fashion Wing  -- icon: 24596
+1802: Thiên Long Đao -- icon: 24598
+1803: Đường Huyền Trang -- icon: 27583
+1804: Wukong -- icon: 27545
+1805: Ngộ Năng -- icon: 27641
+1806: OG73.1 (Seventhree/73) -- icon: 32304
+1807: Mèo Công Chua Bong Bóng -- icon: 7151
+1808: Huyết Thạch -- icon: 22643
+1809: Samehada -- icon: 32358
+1810: Quạt Gunbai -- icon: 32362
+1811: Cà Rốt cute -- icon: 22758
+1812: Mèo Dracula Bá Tước -- icon: 7153
+1813: Mangekyo Sharingan của Shisui -- icon: 20493
+1814: Trunk -- icon: 20913
+1815: Trunk -- icon: 20945
+1816: Trunk -- icon: 20947
+1817: Naruto -- icon: 32200
+1818: Obito -- icon: 32211
+1819: Cuộn Nhẫn thuật -- icon: 14839
+1820: Obito lục đạo -- icon: 32232
+1821: Huy Hiệu đầu lâu -- icon: 10713
+1822: Phân thân chi thuật -- icon: 20600
+1823: Tinh Thạch -- icon: 22641
+1824: Jren Cuồng Nộ -- icon: 13086
+1825: Hộp Nâng cấp jren -- icon: 13087
+1826: Siêu Jren -- icon: 26083
+1827: Huy hiệu cuồng nộ -- icon: 10713
+1828: Chân thiên tử tân thủ -- icon: 10378
+1829: Chân thiên tử tập sự -- icon: 10380
+1830: Chân thiên tử tân binh -- icon: 10381
+1831: Chân thiên tử chiến binh -- icon: 10382
+1832: Chân thiên tử vệ binh -- icon: 10383
+1833: Chân thiên tử sơ cấp -- icon: 10384
+1834: Chân thiên tử siêu cấp -- icon: 10385
+1835: Chân thiên tử siêu thần -- icon: 10387
+1836: Chân thiên tử thần thoại -- icon: 10386
+1837: Tinh Thể -- icon: 10379
+1838: Thần Tối Thượng -- icon: 28945
+1839: Dưa Hấu -- icon: 6778
+1840: Supper GoHan -- icon: 26016
+1841: Broly Angry -- icon: 14677
+1842: Broly Angry God -- icon: 14714
+1843: Bé Na -- icon: 14660
+1844: Broly Angry God -- icon: 14714
+1845: Kong Đa Năng -- icon: 14674
+1846: Mảnh Kong Đa Năng -- icon: 14249
+1847: Kim cô bổng -- icon: 9704
+1848: Black Goku -- icon: 14296
+1849: Black Goku Rose -- icon: 14336
+1850: Thủy Kiếm -- icon: 26376
+1851: Huyết Kiếm -- icon: 26380
+1852: Hỏa Kiếm -- icon: 26384
+1853: bruss nhí -- icon: 12825
+1854: Xu Bang -- icon: 20500
+1855: Trục Nhẫn Thuật -- icon: 14839
+1856: Rồng Orange -- icon: 14342
+1857: Vân Cốt -- icon: 14272
+1858: Cải trang Hợp Thể C3 -- icon: 31081
+1859: Hợp Thể Goku Blue -- icon: 31075
+1860: Độc thạch -- icon: 22646
+1861: Rada dò boss VIP -- icon: 11493
+1862: Hợp Thể Vegeta Blue -- icon: 31038
+1863: Hợp Thể Con Lợn -- icon: 6734
+1864: Tet2026 -- icon: 12768
+1865: Phân thân Lv1 -- icon: 30018
+1866: Phân thân Lv2 -- icon: 30019
+1867: Phân thân Lv3 -- icon: 30020
+1868: Phân thân Lv4 -- icon: 30021
+1869: Phân thân Lv5 -- icon: 30022
+1870: Phân thân Lv6 -- icon: 30023
+1871: Phân thân Lv7 -- icon: 30023
+1872: Hạt cà chua -- icon: 14898
+1873: Hạt bí ngô -- icon: 14899
+1874: Hạt khế -- icon: 14900
+1875: Hạt ngô -- icon: 14901
+1876: Cà chua -- icon: 14902
+1877: Bí ngô -- icon: 14903
+1878: Quả khế -- icon: 14904
+1879: Bắp ngô -- icon: 14905
+1880: Sách Thiêu Đốt Cấp 1 -- icon: 31724
+1881: Sách Thiêu Đốt Cấp 2 -- icon: 31724
+1882: Sách Thiêu Đốt Cấp 3 -- icon: 31724
+1883: Sách Thiêu Đốt Cấp 4 -- icon: 31724
+1884: Sách Thiêu Đốt Cấp 5 -- icon: 31724
+1885: Sách Thiêu Đốt Cấp 6 -- icon: 31724
+1886: Sách Thiêu Đốt Cấp 7 -- icon: 31724
+1887: Sexy -- icon: 32394
+1888: Ma cute -- icon: 32428
+1889: Rồng 4 sao -- icon: 32447
+1890: Cải trang Supper Hulk -- icon: 32454
+1891: Cải trang Poc cáo 9 đuôi -- icon: 15800
+1892: Goku Thiên thần -- icon: 21308
+1893: Tiên Shinhan -- icon: 16367
+1894: Cải trang Pan VIP -- icon: 16131
+1895: Siêu Thánh Saiyan -- icon: 21267
+1896: Super Gogeta Shadow -- icon: 21304
+1897: Cải trang Vegito God -- icon: 21414
+1898: Cải trang Vegito Xeno -- icon: 21472
+1899: Cải trang Giáo sư Bunma -- icon: 16318
+1900: Pet Ma tốc độ -- icon: 16187
+1901: Thú cưỡi rồng Thiên -- icon: 14832
+1902: Thú cưỡi rồng Đen -- icon: 14834
+1903: Thú cưỡi rồng Băng -- icon: 14833
+1904: Thú cưỡi rồng Vô Cực -- icon: -32648
+1905: Sách Biến Hình Trái Đất lv1 -- icon: 30006
+1906: Sách Biến Hình Trái Đất lv2 -- icon: 30007
+1907: Sách Biến Hình Trái Đất lv3 -- icon: 30009
+1908: Sách Biến Hình Trái Đất lv4 -- icon: 30010
+1909: Sách Biến Hình Trái Đất lv5 -- icon: 30011
+1910: Cải trang Tiểu Picolo -- icon: 16172
+1911: Sách Biến Hình Namec lv1 -- icon: 30012
+1912: Sách Biến Hình Namec lv2 -- icon: 30013
+1913: Sách Biến Hình Namec lv3 -- icon: 30014
+1914: Sách Biến Hình Namec lv4 -- icon: 30015
+1915: Sách Biến Hình Namec lv5 -- icon: 30016
+1916: Cải trang Dracula Vip -- icon: 16484
+1917: Sách Biến Hình Xayda lv1 -- icon: 30000
+1918: Sách Biến Hình Xayda lv2 -- icon: 30001
+1919: Sách Biến Hình Xayda lv3 -- icon: 30003
+1920: Sách Biến Hình Xayda lv4 -- icon: 30004
+1921: Sách Biến Hình Xayda lv5 -- icon: 30005
+1922: Phân bón 5p -- icon: 21000
+1923: Phân bón 10P -- icon: 21001
+1924: Phân bón 20P -- icon: 21002
+1925: Phân bón 30P -- icon: 21003
+1926: Thuốc trừ sâu -- icon: 21004
+1927: Nải chuối -- icon: 14906
+1928: Quả dâu tây -- icon: 14909
+1929: Trái dứa -- icon: 14907
+1930: Hạt giống cây chuối -- icon: 14910
+1931: Hạt giống cây dứa -- icon: 14913
+1932: Hạt giống cây dâu tây -- icon: 14912
+1933: Trái thanh long -- icon: 14835
+1934: Hạt giống Thanh long -- icon: 14836
+1935: Hoa hướng dương -- icon: 14837
+1936: Hạt giống Hướng dương -- icon: 14838
+1937: Quả Cà tím -- icon: 14908
+1938: Hạt giống Cà tím -- icon: 14914
+1939: Quả Dưa hấu -- icon: 14915
+1940: Hạt giống Dưa hấu -- icon: 14911
+1941: Củ Cà rốt -- icon: 14840
+1942: Hạt giống Cà rốt -- icon: 14841
+1943: Supper Doremon -- icon: 21510
+1944: Cải trang Xuka bunny -- icon: 15807
+1945: Cải trang Poc bunny -- icon: 15812
+1946: Cải trang Gohan học sinh -- icon: 16252
+1947: Cải trang Nobi-han -- icon: 15844
+1948: Cải trang Chaien -- icon: 15848
+1949: Cải trang Xeko -- icon: 15852
+1950: Sinh tố Cà chua -- icon: 14118
+1951: Sinh tố Cà rốt -- icon: 14119
+1952: Sinh tố Thanh long -- icon: 14120
+1953: Sinh tố Dứa -- icon: 14121
+1954: Sinh tố abc -- icon: 14122
+1955: Sinh tố Khế -- icon: 14123
+1956: Khế đóng hộp -- icon: 14124
+1957: Dứa đóng hộp -- icon: 14125
+1958: Thanh long đóng hộp -- icon: 14126
+1959: Chuối đóng hộp -- icon: 14127
+1960: Tinh dầu Hướng dương -- icon: 14128
+1961: Bắp rang bơ -- icon: 14129
+1962: Ngô luộc -- icon: 14130
+1963: Salat rau củ -- icon: 14131
+1964: Cà tím đóng hộp -- icon: 14132
+1965: Cà rốt đóng hộp -- icon: 14133
+1966: Bánh dứa mật ong -- icon: 14134
+1967: Bánh gato dâu -- icon: 14135
+1968: Bánh bí ngô -- icon: 14136
+1969: Muối tinh -- icon: 14137
+1970: Bột mỳ -- icon: 14138
+1971: Mật ong -- icon: 14139
+1972: Đường phèn -- icon: 14140
+1973: Cải trang Akainu -- icon: 15165
+1974: Thông thạo 7 -- icon: 24708
+1975: Thông thạo 6 -- icon: 24709
+1976: Cải trang Tasumaki -- icon: 32265
+1977: Cải trang Poc Nude -- icon: 26272
+1978: Cải trang Poc YTá -- icon: 15198
+1979: Cải trang Poc YTá Sexy -- icon: 15019
+1980: Cải trang Porunga Shenron -- icon: 15233
+1981: Cải trang Babidi -- icon: 15018
+1982: Cải trang Bulma bunny -- icon: 15763
+1983: Cải trang Hela -- icon: 15051
+1984: Cải trang Gothic -- icon: 15265
+1985: Cải trang Rebecca -- icon: 15390
+1986: Cải trang Saya Kisaragi -- icon: 15450
+1987: Cải trang Yamato -- icon: 15483
+1988: Cải trang SSJ cấp 2 -- icon: 15888
+1989: Cải trang SSJ cấp 3 -- icon: 15891
+1990: Cải trang Broly -- icon: 16474
+1991: Sách Tàng Hình lv1 -- icon: 14523
+1992: Sách Tàng Hình lv2 -- icon: 14524
+1993: Sách Tàng Hình lv3 -- icon: 14525
+1994: Sách Tàng Hình lv4 -- icon: 14526
+1995: Sách Tàng Hình lv5 -- icon: 14527
+1996: Sách Tàng Hình lv6 -- icon: 14528
+1997: Sách Tàng Hình lv7 -- icon: 14529
+1998: Nguyệt Ngọc -- icon: 9453
+1999: Hỏa Ngọc -- icon: 9449
+2000: Bích Ngọc -- icon: 9452
+2001: Thổ Ngọc -- icon: 9455
+2002: Kim Ngọc -- icon: 9450
+2003: Nhật Ngọc -- icon: 9454
+2004: Mộc Ngọc -- icon: 9451
+2005: Thủy Ngọc -- icon: 9456
+2006: Đá thăng cấp -- icon: 9458
+2007: Bùa Bảo Ngọc -- icon: 9457
+2008: Kurama -- icon: 26511
+2009: Dược lê x3 -- icon: 9442
+2010: Dược lê x5 -- icon: 9443
+2011: Dược lê x7 -- icon: 9444
+2012: Dược lê x10 -- icon: 9514
+2013: Thần Long -- icon: 29555
+2014: Mảnh Hồn Đệ Tử Gomah -- icon: 11740
+2015: Bùa Bảo Hộ -- icon: 11742
+2016: Cải trang Gomah -- icon: 11644
+2017: Ma quái -- icon: 32464
+2025: Bùa Mabư Trí Tuệ -- icon: 1403
+2026: Bùa Mabư Mạnh Mẽ -- icon: 1404
+2027: Bùa Mabư Thông Minh -- icon: 1403
+2028: Hộp quà tân thủ -- icon: 9213
+2029: Cải trang Zeno -- icon: 32465
+2030: Cải trang Thần Zeno -- icon: 32497
+2031: Cải trang Thần Zeno -- icon: 32529
+2032: Cải trang Thần Zeno -- icon: 32561
+2033: Ngọc Rồng Siêu Cấp 1 Sao -- icon: 32603
+2034: Ngọc Rồng Siêu Cấp 2 Sao -- icon: 32604
+2035: Ngọc Rồng Siêu Cấp 3 Sao -- icon: 32605
+2036: Ngọc Rồng Siêu Cấp 4 Sao -- icon: 32606
+2037: Ngọc Rồng Siêu Cấp 5 Sao -- icon: 32607
+2038: Ngọc Rồng Siêu Cấp 6 Sao -- icon: 32608
+2039: Ngọc Rồng Siêu Cấp 7 Sao -- icon: 32609
+2040: Hộp Quà Ngọc Rồng Siêu Cấp -- icon: 32610
+2041: Ngọc Tái Sinh -- icon: 32594
+2042: Tinh Hoa Bảo Hộ -- icon: 32595
+2043: Hộp Quà Hit -- icon: 32613
+2044: Tẩy Thạch -- icon: 32612
+2045: Cải trang Gomah Hắc Ám -- icon: 11706
+2046: Vòng Halo Cấp 1 -- icon: -31036
+2047: Huy hiệu ánh sáng -- icon: 32616
+2048: Vòng Halo Cấp 5 -- icon: 32618
+2049: Ngọc đột phá -- icon: 32627
+2050: Tinh thạch -- icon: 32601
+2051: Túi Mảnh Vỡ Bảo Ngọc -- icon: 32625
+2052: Bông tai Porata -- icon: 32615
+2053: Cải trang Gogeta SSJ Blue -- icon: -32766
+2054: Cải trang Vegito SSJ Blue  -- icon: 32725
+2055: Cải trang Super Pôcôlô -- icon: 32723
+2056: Mảnh vỡ bông tai cấp 3 -- icon: 32614
+2057: Tinh Thể Linh Hồn -- icon: 32593
+2058: Bản đồ sói -- icon: -32760
+2059: Cánh băng -- icon: -32755
+2060: Pet Tiểu Yêu -- icon: -32747
+2061: Pet Xích Ma -- icon: -32741
+2062: Pet Thiên Sứ -- icon: -32745
+2063: Lúa Xanh -- icon: -32744
+2064: Lúa Vàng -- icon: -32743
+2065: Pet Ưng Hỏa -- icon: -32708
+2066: Bạch Ngọc -- icon: 9448
+2067: Quạt ba tiêu -- icon: -32740
+2068: Gậy Paparonis -- icon: -32724
+2069: Kiếm Majn Salsa -- icon: -32705
+2070: Súng Gamma 1 -- icon: -32680
+2071: Súng Gamma 2 -- icon: -32701
+2072: Cánh vàng -- icon: -32657
+2073: Rương rồng thần -- icon: -32647
+2074: Tinh Thể -- icon: -32645
+2075: Đá Ngục Tù -- icon: 20870
+2076: Youtuber -- icon: -32644
+2077: Tiktoker -- icon: -32608
+2078: Sologan -- icon: -32609
+2079: Trùm cuối -- icon: -32641
+2080: Tinh Thạch Cổng Rồng -- icon: -32399
+2081: Mảnh Lõi Namec -- icon: -32398
+2082: Linh Kiện Cơ Khí Namec -- icon: -32397
+2083: Ấn Cộng Hưởng Porunga -- icon: -32396
+2084: Tân Binh Cổng Rồng -- icon: -32395
+2085: Vệ Binh Trạm KI -- icon: -32394
+2086: Chưởng Ấn Lõi Rồng -- icon: -32393
+2087: Thủ Hộ Porunga -- icon: -32392
+2088: Long Ấn Namek -- icon: -32391
+2089: Trượng Trưởng Lão Namek -- icon: -32386
+2090: Thẻ Ra Vào Căn Cứ Lõi Rồng -- icon: -32385
+2091: Phi Thuyền Trinh Sát Namek -- icon: -32375
+2092: Long Linh -- icon: -32373
+2093: Thổ Long Con -- icon: -32371
+2094: Nấm Cam Con -- icon: -32287
+2095: Mèo -- icon: -32286
+2096: Tung Tung Sahur -- icon: -32285
+2097: Vợt Bắt Nấm -- icon: -32281
+2098: Nấm Linh Khí -- icon: -32280
+2099: Nấm Sinh Lực -- icon: -32279
+2100: Sushi năng lượng -- icon: -32277
+2101: Ngọc rồng Toronbo 1 sao -- icon: 16586
+2102: Ngọc rồng Toronbo 2 sao -- icon: 16587
+2110: Bánh Trung Thu 1 sao -- icon: -32026
+2111: Bánh Trung Thu 2 sao -- icon: -32025
+2112: Bánh Trung Thu 3 sao -- icon: -32024
+2113: Bánh Trung Thu 4 sao -- icon: -32023
+2114: Bánh Trung Thu 5 sao -- icon: -32022
+2115: Bánh Trung Thu 6 sao -- icon: -32021
+2116: Bánh Trung Thu 7 sao -- icon: -32020
+2200: Hũ Vàng -- icon: 22652
+2201: Mảnh Gomah -- icon: 22715
+2202: Mảnh Demigra -- icon: 22716
+2203: Mảnh Ultimate Hearts -- icon: 22717
+2204: Mảnh Zamala -- icon: 22718
+2205: Pet Hỏa Tiểu Long -- icon: 22790
+2206: Pet Tử Diễm Long -- icon: 22792
+2207: Pet Thiên Hỏa Long -- icon: 22794
+2208: Demigra -- icon: 22800
+2209: Zamala -- icon: 25000
+2210: Lugia -- icon: 16953
+2211: Hồng ngọc -- icon: 22651
+2300: Biệt đội Gas -- icon: -32276
+2301: Biệt đội Gas -- icon: -32245
+2302: Biệt đội Gas -- icon: -32214
+2303: Biệt đội Gas -- icon: -32182
+2304: Cải trang -- icon: -32152
+2305: Cải Trang Granola -- icon: -32120
+2400: Gạo tẻ -- icon: 28874
+2401: Nếp dẻo -- icon: 28875
+2402: Đậu xanh -- icon: 28876
+2403: Trứng Trung Thu -- icon: 28877
+2404: Lạp xưởng -- icon: 28878
+2405: Bánh dẻo -- icon: 28879
+2406: Bánh gạo nướng -- icon: 28880
+2407: Bánh đậu xanh -- icon: 28881
+2408: Đậu thần siêu cấp -- icon: 14259
+2409: Bánh Trung Thu thượng hạng 02 -- icon: 28881
+2410: Cà rốt Trung Thu -- icon: 28885
+2411: Đuôi khỉ Trung Thu -- icon: 28887
+2412: Trống ếch -- icon: 28941
+2413: CT Hằng Nga Hồng Diễm -- icon: 16762
+2415: Pet Bunny Mây Hồng -- icon: 28890
+2416: Hộp quà Trung Thu -- icon: 28889
+2417: Mâm ngũ quả -- icon: 28888
+2418: Đèn lồng cá chép -- icon: 28796
+2419: Đèn lồng ngôi sao -- icon: 28822
+2420: Rồng lân phun lửa -- icon: 28848
+2421: Ngọc Trung Thu -- icon: 32100
+2422: Thỏ gõ búa -- icon: 28892
+2423: Cờ cà rốt -- icon: 16010
+2424: Hạt Giống -- icon: 16017
+2425: Cà rốt thu hoạch Trung Thu -- icon: 28886
+2426: CT Kirin múa lân -- icon: 13914
+2427: Kỳ Lân -- icon: 16014
+2428: Cải trang Monster Carot -- icon: 16023
+2429: Ánh trăng tròn -- icon: 16880
+2430: Bánh dẻo thỏ trắng -- icon: 16882
+2431: Bánh dẻo thỏ xanh -- icon: 16883
+2432: Bánh dẻo thỏ hồng -- icon: 16884
+2433: Thỏ con Trung Thu -- icon: 32101
+2434: Cải trang Hearts -- icon: 16165
+2435: Pet Thỏ Ngọc -- icon: 29827
+2436: Cải trang Bulma Tai Thỏ -- icon: -31991
+2437: Thiên thạch -- icon: -31990
+2438: Bùa thiên sứ -- icon: -31989
+2439: Bùa thiên sứ -- icon: -31988
+2440: Bùa thiên sứ -- icon: -31987
+2441: Cải trang Gamma 02 -- icon: 32148
+2442: Cải trang Gamma 01 -- icon: 32181
+2450: Bước Hoa Lam -- icon: 10482
+2451: Bước Hoa Tím -- icon: 10483
+2452: Bước Hoa Hồng -- icon: 10484
+2453: Hoa hồng đỏ -- icon: -31934
+2454: Hoa hồng xanh -- icon: -31933
+2455: Hoa hồng vàng -- icon: -31932
+2456: Giấy màu -- icon: -31936
+2457: Giỏ rỗng -- icon: -31935
+2458: Bó hoa hồng đỏ -- icon: -31931
+2459: Bó hoa hồng xanh -- icon: -31930
+2460: Bó hoa hồng vàng -- icon: -31929
+2461: Giỏ Hoa Hồng đỏ -- icon: -31928
+2462: Giỏ Hoa Hồng xanh -- icon: -31927
+2463: Giỏ Hoa Hồng vàng -- icon: -31926
+2464: Bulma Phố Thị -- icon: -31898
+2465: Launch Kiêu Sa -- icon: -31869
+2466: Android 18 Chiến Thần -- icon: -31836
+2467: Vegeta Dracula -- icon: 17164
+2468: Đầu lâu -- icon: 17471
+2469: Mắt Quỷ -- icon: 17472
+2470: Thịt thối -- icon: 17473
+2471: Trái Cấm Halloween -- icon: 17257
+2472: Hộp Quà Bí Ngô -- icon: 17264
+2473: Bánh Cầu Vồng -- icon: 17258
+2474: Mèo đen phù thủy -- icon: 17441
+2475: Pet Rồng Xương -- icon: 17384
+2476: Pet Mưa bay -- icon: 17398
+2478: Vé Vip -- icon: 16952
+2479: Ma Vương Nhí Picolo -- icon: 17517
+2480: Thanh Socola -- icon: -31760
+2481: Huyết Dược Halloween -- icon: -31759
+2482: Súp Bí Ngô -- icon: -31758
+2483: Kẹo Huyết -- icon: -31757
+2484: Phô Mai Ma Quái -- icon: -31756
+2485: Pet Tiểu Tử Thần -- icon: -31698
+2486: Pet Miêu Linh Ma Thuật -- icon: -31696
+2487: Cải trang Vua Bí Ngô Địa Ngục -- icon: 17301
+2488: Linh Hồn Bí Ngô -- icon: 17300
+2489: Pet Vua Bí Ngô Địa Ngục -- icon: 17301
+2490: Gậy Bí Ngô -- icon: 17266
+2491: Cánh Thần Bí -- icon: 17273
+2492: Burny -- icon: 17280
+2493: Cinder King -- icon: 17287
+2494: Gohan Zombie -- icon: 17401
+2495: Goku Ma Sói -- icon: -31701
+2496: Pet Chú Hề Bí Ngô -- icon: 17464
+2497: Huy hiệu Kiếm Z -- icon: 13921
+2498: Vegito Super Saiyan Blue -- icon: -31693
+2499: Vegito -- icon: -31688
+2500: Gogeta -- icon: -31620
+2501: Boruto -- icon: -31591
+2502: Hợp thể xd -- icon: -31590
+2503: Hợp thể td -- icon: -31557
+2504: Hợp thể nm -- icon: -31525
+2505: Hearts Godslayer -- icon: -31461
+2506: Cờ Nro Blue -- icon: -31438
+2507: Cờ Lãng Lãng -- icon: -31433
+2508: CT Black Fide -- icon: -31405
+2509: Goku -- icon: -31376
+2510: CT Bubbles -- icon: -31340
+2511: CT Wukong SSJ4 -- icon: -31307
+2512: CT Zaiko -- icon: -31306
+2513: Bánh Kem 1 sao -- icon: -31269
+2514: Bánh Kem 2 sao -- icon: -31268
+2515: Giáp luyện tập cấp 5 -- icon: -31267
+2516: Hộp quà Granolal -- icon: 17076
+2517: Mảnh Granolal -- icon: 17075
+2518: Kính Ngắm -- icon: 17077
+2519: Thẻ Khỉ Oozaru Cấp 1 -- icon: 15973
+2520: Thẻ Khỉ Oozaru Cấp 2 -- icon: 15974
+2521: Cải trang mới Saiyan -- icon: -31266
+2522: Cải trang mới Trái Đất -- icon: -31234
+2523: Cải trang mới Namek -- icon: -31202
+2524: Cải Trang Granola Hắc Ám -- icon: -32120
+2525: Bùa Chống Hoá Đá -- icon: 15960
+2526: Capsule Corp -- icon: -31169
+2527: Ngọc Bội Ngũ Hành -- icon: -31168
+2528: Ngọc Bội Ngũ Hành VIP -- icon: -31167
+2529: Trunks Học Đường -- icon: 22294
+2530: Lá trà tươi -- icon: 28198
+2531: Nia tre -- icon: 28206
+2532: Que tre -- icon: 28200
+2533: Hoa cúc -- icon: 28207
+2534: Túi trà khô -- icon: 28202
+2535: Ván Bay Hộp Bút -- icon: 28002
+2536: Mèo Bút Chì -- icon: 28000
+2537: Miu Thủ Khoa -- icon: 28001
+2538: Cánh Hắc Ám -- icon: 17519
+2539: Thẻ Đổi Tên Đặc Biệt -- icon: 17163
+2542: Thẻ Đổi Tên Đặc Biệt -- icon: 17163
+2544: Kiếm Z Vip -- icon: -31116
+2545: Bong Bóng sale -- icon: -31093
+2546: Huy hiệu Gậy Phép -- icon: -30956
+2547: Cải trang Panzy -- icon: -30988
+2551: Cải trang Majin Duu -- icon: -30937
+2552: Ma Tẩu Arinsu -- icon: -30938
+2553: Cải trang Majin Duu -- icon: -30936
+2554: Túi Hồng Ngọc (Nhỏ) -- icon: -30903
+2555: Túi Hồng Ngọc (Vừa) -- icon: -30902
+2556: Túi Hồng Ngọc (Lớn) -- icon: -30901
+2557: Gói lá trà tươi -- icon: -30900
+2558: Mảnh Vỡ Halo -- icon: 32619
+2559: Đá Ánh Sáng Halo -- icon: 32621
+2560: Vòng Halo Cấp 2 -- icon: 32616
+2561: Vòng Halo Cấp 3 -- icon: 32623
+2562: Vòng Halo Cấp 4 -- icon: 32617
+2563: Máy Dò Ánh Sáng -- icon: 32620
+2564: Pha Lê Halo -- icon: -31033
+2565: Cải trang Super Broly SSJ4 -- icon: 14736
+2566: Chuông Giáng Sinh -- icon: -30899
+2567: Quả Thông -- icon: -30898
+2568: Kẹo Gậy -- icon: -30897
+2569: Bông tuyết Noel -- icon: -30896
+2570: Mũ Tuần Lộc -- icon: -30895
+2571: Pet Thiên Thần Băng -- icon: 28009
+2572: Pet Tuần Lộc Giáng Sinh -- icon: 28011
+2573: Gậy Giáng Sinh -- icon: 28012
+2574: Hộp Diêm Thống Nhất -- icon: 28017
+2575: Que diêm -- icon: 28018
+2576: Que diêm bùng cháy -- icon: 28019
+2577: Dù Băng -- icon: 28020
+2578: Máy tạo tuyết -- icon: 28026
+2579: Trượng Tuyết -- icon: 28027
+2580: Goku God -- icon: 28028
+2581: Thạch băng nhỏ -- icon: 28029
+2582: Hộp quà băng -- icon: 28030
+2583: Thạch băng vừa -- icon: 28068
+2584: Thạch băng lớn -- icon: 28069
+2585: Pet Tuần Lộc -- icon: 28092
+2586: Ván Trượt Tuyết -- icon: 28093
+2587: Hộp quà Giáng Sinh -- icon: 28094
+2588: Bánh Người Tuyết -- icon: 28103
+2589: Bánh Quy Socola -- icon: 28104
+2590: Bánh Quy Socola Đen -- icon: 28105
+2591: Merry Christmas -- icon: 28106
